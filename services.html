@@ -1,0 +1,737 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Services &amp; Pricing - Revive Unisex Salon</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&amp;family=Plus+Jakarta+Sans:wght@400;600&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-error": "#ffffff",
+                        "tertiary-fixed": "#e5e2df",
+                        "on-secondary-fixed-variant": "#574500",
+                        "on-tertiary": "#ffffff",
+                        "surface-bright": "#fbf9f8",
+                        "secondary-container": "#fed65b",
+                        "on-secondary-fixed": "#241a00",
+                        "on-primary-container": "#858383",
+                        "surface-container-lowest": "#ffffff",
+                        "tertiary": "#000000",
+                        "on-tertiary-fixed": "#1c1c1a",
+                        "tertiary-container": "#1c1c1a",
+                        "outline-variant": "#c4c7c7",
+                        "on-background": "#1b1c1c",
+                        "background": "#fbf9f8",
+                        "surface-container-high": "#eae8e7",
+                        "primary-fixed-dim": "#c8c6c5",
+                        "surface-container-highest": "#e4e2e1",
+                        "surface-dim": "#dcd9d9",
+                        "secondary": "#735c00",
+                        "on-primary-fixed": "#1c1b1b",
+                        "inverse-on-surface": "#f3f0f0",
+                        "outline": "#747878",
+                        "on-primary": "#ffffff",
+                        "surface-container-low": "#f6f3f2",
+                        "surface-container": "#f0eded",
+                        "inverse-surface": "#303030",
+                        "on-tertiary-fixed-variant": "#474745",
+                        "surface": "#fbf9f8",
+                        "on-tertiary-container": "#858481",
+                        "on-surface-variant": "#444748",
+                        "primary-fixed": "#e5e2e1",
+                        "primary": "#000000",
+                        "error-container": "#ffdad6",
+                        "on-primary-fixed-variant": "#474646",
+                        "secondary-fixed-dim": "#e9c349",
+                        "primary-container": "#1c1b1b",
+                        "error": "#ba1a1a",
+                        "on-secondary": "#ffffff",
+                        "on-error-container": "#93000a",
+                        "surface-variant": "#e4e2e1",
+                        "tertiary-fixed-dim": "#c8c6c3",
+                        "inverse-primary": "#c8c6c5",
+                        "surface-tint": "#5f5e5e",
+                        "on-surface": "#1b1c1c",
+                        "on-secondary-container": "#745c00",
+                        "secondary-fixed": "#ffe088",
+                        "gold": "#D4AF37",
+                        "dark": "#121212"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "gutter": "24px",
+                        "margin-mobile": "20px",
+                        "margin-desktop": "64px",
+                        "container-max-width": "1280px",
+                        "unit": "8px",
+                        "section-gap": "120px"
+                    },
+                    "fontFamily": {
+                        "display-lg": ["Playfair Display"],
+                        "display-lg-mobile": ["Playfair Display"],
+                        "headline-md": ["Playfair Display"],
+                        "body-lg": ["Plus Jakarta Sans"],
+                        "headline-sm": ["Playfair Display"],
+                        "body-md": ["Plus Jakarta Sans"],
+                        "label-bold": ["Plus Jakarta Sans"],
+                        "button": ["Plus Jakarta Sans"]
+                    },
+                    "fontSize": {
+                        "display-lg": ["48px", { "lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "display-lg-mobile": ["36px", { "lineHeight": "1.2", "letterSpacing": "-0.01em", "fontWeight": "700" }],
+                        "headline-md": ["32px", { "lineHeight": "1.3", "fontWeight": "600" }],
+                        "body-lg": ["18px", { "lineHeight": "1.6", "fontWeight": "400" }],
+                        "headline-sm": ["24px", { "lineHeight": "1.4", "fontWeight": "600" }],
+                        "body-md": ["16px", { "lineHeight": "1.6", "fontWeight": "400" }],
+                        "label-bold": ["14px", { "lineHeight": "1.2", "letterSpacing": "0.05em", "fontWeight": "600" }],
+                        "button": ["16px", { "lineHeight": "1.0", "letterSpacing": "0.02em", "fontWeight": "600" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .masonry-grid {
+            column-count: 1;
+            column-gap: 24px;
+        }
+        @media (min-width: 768px) {
+            .masonry-grid { column-count: 2; }
+        }
+        @media (min-width: 1024px) {
+            .masonry-grid { column-count: 3; }
+        }
+        .masonry-item {
+            break-inside: avoid;
+            margin-bottom: 24px;
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border: 1px solid rgba(255, 255, 255, 0.4);
+            box-shadow: 0 4px 30px rgba(0, 0, 0, 0.05);
+        }
+        .luxury-shadow {
+            box-shadow: 0px 10px 40px rgba(0,0,0,0.04);
+        }
+        .hover-elevate {
+            transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+        }
+        .hover-elevate:hover {
+            transform: translateY(-5px);
+            box-shadow: 0px 15px 50px rgba(0,0,0,0.08);
+        }
+        
+        .image-zoom-container {
+            overflow: hidden;
+            border-radius: 0.75rem;
+        }
+        .image-zoom {
+            transition: transform 0.5s ease;
+        }
+        .image-zoom-container:hover .image-zoom {
+            transform: scale(1.05);
+        }
+        
+        .gold-border { border-color: #D4AF37; }
+        .text-gold { color: #D4AF37; }
+        .bg-gold { background-color: #D4AF37; }
+
+        /* Custom Tabs */
+        .tab-btn {
+            transition: all 0.3s ease;
+        }
+        .tab-btn.active {
+            background-color: #121212;
+            color: #ffffff;
+            border-color: #121212;
+        }
+        .tab-content {
+            display: none;
+            animation: fadeIn 0.5s ease;
+        }
+        .tab-content.active {
+            display: block;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        
+        .search-input:focus {
+            outline: none;
+            border-color: #D4AF37;
+            box-shadow: 0 0 0 1px #D4AF37;
+        }
+    </style>
+<style>*, ::before, ::after{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }/* ! tailwindcss v3.4.17 | MIT License | https://tailwindcss.com */*,::after,::before{box-sizing:border-box;border-width:0;border-style:solid;border-color:#e5e7eb}::after,::before{--tw-content:''}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;tab-size:4;font-family:ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0;padding:0}legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}[type='text'],input:where(:not([type])),[type='email'],[type='url'],[type='password'],[type='number'],[type='date'],[type='datetime-local'],[type='month'],[type='search'],[type='tel'],[type='time'],[type='week'],[multiple],textarea,select{-webkit-appearance:none;appearance:none;background-color:#fff;border-color:#6b7280;border-width:1px;border-radius:0px;padding-top:0.5rem;padding-right:0.75rem;padding-bottom:0.5rem;padding-left:0.75rem;font-size:1rem;line-height:1.5rem;--tw-shadow:0 0 #0000;}[type='text']:focus, input:where(:not([type])):focus, [type='email']:focus, [type='url']:focus, [type='password']:focus, [type='number']:focus, [type='date']:focus, [type='datetime-local']:focus, [type='month']:focus, [type='search']:focus, [type='tel']:focus, [type='time']:focus, [type='week']:focus, [multiple]:focus, textarea:focus, select:focus{outline:2px solid transparent;outline-offset:2px;--tw-ring-inset:var(--tw-empty,/*!*/ /*!*/);--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:#2563eb;--tw-ring-offset-shadow:var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);--tw-ring-shadow:var(--tw-ring-inset) 0 0 0 calc(1px + var(--tw-ring-offset-width)) var(--tw-ring-color);box-shadow:var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow);border-color:#2563eb}input::placeholder,textarea::placeholder{color:#6b7280;opacity:1}::-webkit-datetime-edit-fields-wrapper{padding:0}::-webkit-date-and-time-value{min-height:1.5em;text-align:inherit}::-webkit-datetime-edit{display:inline-flex}::-webkit-datetime-edit,::-webkit-datetime-edit-year-field,::-webkit-datetime-edit-month-field,::-webkit-datetime-edit-day-field,::-webkit-datetime-edit-hour-field,::-webkit-datetime-edit-minute-field,::-webkit-datetime-edit-second-field,::-webkit-datetime-edit-millisecond-field,::-webkit-datetime-edit-meridiem-field{padding-top:0;padding-bottom:0}select{background-image:url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 20 20'%3e%3cpath stroke='%236b7280' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='M6 8l4 4 4-4'/%3e%3c/svg%3e");background-position:right 0.5rem center;background-repeat:no-repeat;background-size:1.5em 1.5em;padding-right:2.5rem;print-color-adjust:exact}[multiple],[size]:where(select:not([size="1"])){background-image:initial;background-position:initial;background-repeat:unset;background-size:initial;padding-right:0.75rem;print-color-adjust:unset}[type='checkbox'],[type='radio']{-webkit-appearance:none;appearance:none;padding:0;print-color-adjust:exact;display:inline-block;vertical-align:middle;background-origin:border-box;-webkit-user-select:none;user-select:none;flex-shrink:0;height:1rem;width:1rem;color:#2563eb;background-color:#fff;border-color:#6b7280;border-width:1px;--tw-shadow:0 0 #0000}[type='checkbox']{border-radius:0px}[type='radio']{border-radius:100%}[type='checkbox']:focus,[type='radio']:focus{outline:2px solid transparent;outline-offset:2px;--tw-ring-inset:var(--tw-empty,/*!*/ /*!*/);--tw-ring-offset-width:2px;--tw-ring-offset-color:#fff;--tw-ring-color:#2563eb;--tw-ring-offset-shadow:var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);--tw-ring-shadow:var(--tw-ring-inset) 0 0 0 calc(2px + var(--tw-ring-offset-width)) var(--tw-ring-color);box-shadow:var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow)}[type='checkbox']:checked,[type='radio']:checked{border-color:transparent;background-color:currentColor;background-size:100% 100%;background-position:center;background-repeat:no-repeat}[type='checkbox']:checked{background-image:url("data:image/svg+xml,%3csvg viewBox='0 0 16 16' fill='white' xmlns='http://www.w3.org/2000/svg'%3e%3cpath d='M12.207 4.793a1 1 0 010 1.414l-5 5a1 1 0 01-1.414 0l-2-2a1 1 0 011.414-1.414L6.5 9.086l4.293-4.293a1 1 0 011.414 0z'/%3e%3c/svg%3e");}@media (forced-colors: active) {[type='checkbox']:checked{-webkit-appearance:auto;appearance:auto}}[type='radio']:checked{background-image:url("data:image/svg+xml,%3csvg viewBox='0 0 16 16' fill='white' xmlns='http://www.w3.org/2000/svg'%3e%3ccircle cx='8' cy='8' r='3'/%3e%3c/svg%3e");}@media (forced-colors: active) {[type='radio']:checked{-webkit-appearance:auto;appearance:auto}}[type='checkbox']:checked:hover,[type='checkbox']:checked:focus,[type='radio']:checked:hover,[type='radio']:checked:focus{border-color:transparent;background-color:currentColor}[type='checkbox']:indeterminate{background-image:url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 16 16'%3e%3cpath stroke='white' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='M4 8h8'/%3e%3c/svg%3e");border-color:transparent;background-color:currentColor;background-size:100% 100%;background-position:center;background-repeat:no-repeat;}@media (forced-colors: active) {[type='checkbox']:indeterminate{-webkit-appearance:auto;appearance:auto}}[type='checkbox']:indeterminate:hover,[type='checkbox']:indeterminate:focus{border-color:transparent;background-color:currentColor}[type='file']{background:unset;border-color:inherit;border-width:0;border-radius:0;padding:0;font-size:unset;line-height:inherit}[type='file']:focus{outline:1px solid ButtonText;outline:1px auto -webkit-focus-ring-color}.fixed{position:fixed}.absolute{position:absolute}.relative{position:relative}.inset-0{inset:0px}.left-3{left:0.75rem}.right-0{right:0px}.right-6{right:1.5rem}.top-0{top:0px}.top-1\/2{top:50%}.top-6{top:1.5rem}.z-10{z-index:10}.z-50{z-index:50}.col-span-1{grid-column:span 1 / span 1}.mx-auto{margin-left:auto;margin-right:auto}.mb-1{margin-bottom:0.25rem}.mb-12{margin-bottom:3rem}.mb-2{margin-bottom:0.5rem}.mb-4{margin-bottom:1rem}.mb-6{margin-bottom:1.5rem}.mb-8{margin-bottom:2rem}.mt-12{margin-top:3rem}.mt-8{margin-top:2rem}.block{display:block}.flex{display:flex}.grid{display:grid}.hidden{display:none}.h-full{height:100%}.w-72{width:18rem}.w-full{width:100%}.max-w-2xl{max-width:42rem}.max-w-container-max-width{max-width:1280px}.flex-grow{flex-grow:1}.-translate-y-1\/2{--tw-translate-y:-50%;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.transform{transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.grid-cols-1{grid-template-columns:repeat(1, minmax(0, 1fr))}.flex-col{flex-direction:column}.flex-wrap{flex-wrap:wrap}.items-start{align-items:flex-start}.items-end{align-items:flex-end}.items-center{align-items:center}.justify-start{justify-content:flex-start}.justify-end{justify-content:flex-end}.justify-center{justify-content:center}.justify-between{justify-content:space-between}.gap-1{gap:0.25rem}.gap-2{gap:0.5rem}.gap-3{gap:0.75rem}.gap-4{gap:1rem}.gap-6{gap:1.5rem}.gap-8{gap:2rem}.gap-gutter{gap:24px}.space-x-gutter > :not([hidden]) ~ :not([hidden]){--tw-space-x-reverse:0;margin-right:calc(24px * var(--tw-space-x-reverse));margin-left:calc(24px * calc(1 - var(--tw-space-x-reverse)))}.space-y-4 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1rem * var(--tw-space-y-reverse))}.self-start{align-self:flex-start}.overflow-hidden{overflow:hidden}.overflow-x-hidden{overflow-x:hidden}.rounded-full{border-radius:9999px}.rounded-lg{border-radius:0.5rem}.rounded-xl{border-radius:0.75rem}.rounded-bl-lg{border-bottom-left-radius:0.5rem}.border{border-width:1px}.border-b-2{border-bottom-width:2px}.border-l-4{border-left-width:4px}.border-t{border-top-width:1px}.border-dark{--tw-border-opacity:1;border-color:rgb(18 18 18 / var(--tw-border-opacity, 1))}.border-gold{--tw-border-opacity:1;border-color:rgb(212 175 55 / var(--tw-border-opacity, 1))}.border-gold\/30{border-color:rgb(212 175 55 / 0.3)}.border-gold\/50{border-color:rgb(212 175 55 / 0.5)}.border-outline-variant{--tw-border-opacity:1;border-color:rgb(196 199 199 / var(--tw-border-opacity, 1))}.border-outline-variant\/30{border-color:rgb(196 199 199 / 0.3)}.border-secondary{--tw-border-opacity:1;border-color:rgb(115 92 0 / var(--tw-border-opacity, 1))}.bg-black\/50{background-color:rgb(0 0 0 / 0.5)}.bg-dark{--tw-bg-opacity:1;background-color:rgb(18 18 18 / var(--tw-bg-opacity, 1))}.bg-gold{--tw-bg-opacity:1;background-color:rgb(212 175 55 / var(--tw-bg-opacity, 1))}.bg-gold\/20{background-color:rgb(212 175 55 / 0.2)}.bg-primary{--tw-bg-opacity:1;background-color:rgb(0 0 0 / var(--tw-bg-opacity, 1))}.bg-surface{--tw-bg-opacity:1;background-color:rgb(251 249 248 / var(--tw-bg-opacity, 1))}.bg-surface-container-high{--tw-bg-opacity:1;background-color:rgb(234 232 231 / var(--tw-bg-opacity, 1))}.bg-surface-container-low{--tw-bg-opacity:1;background-color:rgb(246 243 242 / var(--tw-bg-opacity, 1))}.bg-surface-container-lowest{--tw-bg-opacity:1;background-color:rgb(255 255 255 / var(--tw-bg-opacity, 1))}.bg-surface\/80{background-color:rgb(251 249 248 / 0.8)}.bg-transparent{background-color:transparent}.p-6{padding:1.5rem}.p-8{padding:2rem}.px-3{padding-left:0.75rem;padding-right:0.75rem}.px-4{padding-left:1rem;padding-right:1rem}.px-6{padding-left:1.5rem;padding-right:1.5rem}.px-8{padding-left:2rem;padding-right:2rem}.px-margin-mobile{padding-left:20px;padding-right:20px}.py-1{padding-top:0.25rem;padding-bottom:0.25rem}.py-2{padding-top:0.5rem;padding-bottom:0.5rem}.py-3{padding-top:0.75rem;padding-bottom:0.75rem}.py-4{padding-top:1rem;padding-bottom:1rem}.py-section-gap{padding-top:120px;padding-bottom:120px}.pb-section-gap{padding-bottom:120px}.pl-10{padding-left:2.5rem}.pl-3{padding-left:0.75rem}.pr-4{padding-right:1rem}.pt-8{padding-top:2rem}.pt-\[80px\]{padding-top:80px}.pt-section-gap{padding-top:120px}.text-center{text-align:center}.font-body-lg{font-family:Plus Jakarta Sans}.font-body-md{font-family:Plus Jakarta Sans}.font-button{font-family:Plus Jakarta Sans}.font-display-lg{font-family:Playfair Display}.font-display-lg-mobile{font-family:Playfair Display}.font-headline-md{font-family:Playfair Display}.font-headline-sm{font-family:Playfair Display}.font-label-bold{font-family:Plus Jakarta Sans}.text-2xl{font-size:1.5rem;line-height:2rem}.text-\[10px\]{font-size:10px}.text-body-lg{font-size:18px;line-height:1.6;font-weight:400}.text-body-md{font-size:16px;line-height:1.6;font-weight:400}.text-button{font-size:16px;line-height:1.0;letter-spacing:0.02em;font-weight:600}.text-display-lg-mobile{font-size:36px;line-height:1.2;letter-spacing:-0.01em;font-weight:700}.text-headline-md{font-size:32px;line-height:1.3;font-weight:600}.text-headline-sm{font-size:24px;line-height:1.4;font-weight:600}.text-label-bold{font-size:14px;line-height:1.2;letter-spacing:0.05em;font-weight:600}.text-lg{font-size:1.125rem;line-height:1.75rem}.text-sm{font-size:0.875rem;line-height:1.25rem}.text-xs{font-size:0.75rem;line-height:1rem}.uppercase{text-transform:uppercase}.tracking-tighter{letter-spacing:-0.05em}.tracking-wider{letter-spacing:0.05em}.text-dark{--tw-text-opacity:1;color:rgb(18 18 18 / var(--tw-text-opacity, 1))}.text-gold{--tw-text-opacity:1;color:rgb(212 175 55 / var(--tw-text-opacity, 1))}.text-gray-300{--tw-text-opacity:1;color:rgb(209 213 219 / var(--tw-text-opacity, 1))}.text-on-primary{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.text-on-surface{--tw-text-opacity:1;color:rgb(27 28 28 / var(--tw-text-opacity, 1))}.text-on-surface-variant{--tw-text-opacity:1;color:rgb(68 71 72 / var(--tw-text-opacity, 1))}.text-primary{--tw-text-opacity:1;color:rgb(0 0 0 / var(--tw-text-opacity, 1))}.text-white{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.underline{-webkit-text-decoration-line:underline;text-decoration-line:underline}.antialiased{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}.opacity-80{opacity:0.8}.shadow-2xl{--tw-shadow:0 25px 50px -12px rgb(0 0 0 / 0.25);--tw-shadow-colored:0 25px 50px -12px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-\[0_0_15px_rgba\(212\2c 175\2c 55\2c 0\.4\)\]{--tw-shadow:0 0 15px rgba(212,175,55,0.4);--tw-shadow-colored:0 0 15px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-\[0px_10px_40px_rgba\(0\2c 0\2c 0\2c 0\.04\)\]{--tw-shadow:0px 10px 40px rgba(0,0,0,0.04);--tw-shadow-colored:0px 10px 40px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-sm{--tw-shadow:0 1px 2px 0 rgb(0 0 0 / 0.05);--tw-shadow-colored:0 1px 2px 0 var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.backdrop-blur-md{--tw-backdrop-blur:blur(12px);-webkit-backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia)}.backdrop-blur-sm{--tw-backdrop-blur:blur(4px);-webkit-backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia)}.transition-all{transition-property:all;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.transition-colors{transition-property:color, background-color, border-color, fill, stroke, -webkit-text-decoration-color;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, -webkit-text-decoration-color;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.duration-200{transition-duration:200ms}.duration-300{transition-duration:300ms}.hover\:border-dark:hover{--tw-border-opacity:1;border-color:rgb(18 18 18 / var(--tw-border-opacity, 1))}.hover\:bg-dark:hover{--tw-bg-opacity:1;background-color:rgb(18 18 18 / var(--tw-bg-opacity, 1))}.hover\:bg-gold:hover{--tw-bg-opacity:1;background-color:rgb(212 175 55 / var(--tw-bg-opacity, 1))}.hover\:bg-opacity-90:hover{--tw-bg-opacity:0.9}.hover\:text-secondary:hover{--tw-text-opacity:1;color:rgb(115 92 0 / var(--tw-text-opacity, 1))}.hover\:text-white:hover{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.dark\:bg-surface-container-highest:is(.dark *){--tw-bg-opacity:1;background-color:rgb(228 226 225 / var(--tw-bg-opacity, 1))}@media (min-width: 768px){.md\:col-span-1{grid-column:span 1 / span 1}.md\:col-span-3{grid-column:span 3 / span 3}.md\:col-span-4{grid-column:span 4 / span 4}.md\:mb-0{margin-bottom:0px}.md\:block{display:block}.md\:flex{display:flex}.md\:hidden{display:none}.md\:w-72{width:18rem}.md\:w-auto{width:auto}.md\:scale-105{--tw-scale-x:1.05;--tw-scale-y:1.05;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.md\:grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.md\:grid-cols-3{grid-template-columns:repeat(3, minmax(0, 1fr))}.md\:grid-cols-4{grid-template-columns:repeat(4, minmax(0, 1fr))}.md\:flex-row{flex-direction:row}.md\:items-center{align-items:center}.md\:justify-end{justify-content:flex-end}.md\:px-12{padding-left:3rem;padding-right:3rem}.md\:px-margin-desktop{padding-left:64px;padding-right:64px}.md\:font-display-lg{font-family:Playfair Display}.md\:text-display-lg{font-size:48px;line-height:1.2;letter-spacing:-0.02em;font-weight:700}}@media (min-width: 1024px){.lg\:col-span-2{grid-column:span 2 / span 2}.lg\:grid-cols-3{grid-template-columns:repeat(3, minmax(0, 1fr))}}</style><style id="antigravity-scroll-lock-style">
+  html:root body.antigravity-scroll-lock {
+    overflow: hidden !important;
+  }
+</style><style>
+  body::-webkit-scrollbar {
+    display: none;
+  }
+  html::-webkit-scrollbar {
+    display: none;
+  }
+</style></head>
+<body class="bg-surface text-on-surface antialiased font-body-md overflow-x-hidden pt-[80px] antigravity-scroll-lock">
+<!-- TopNavBar -->
+<header class="fixed top-0 w-full z-50 bg-surface/80 backdrop-blur-md shadow-sm shadow-[0px_10px_40px_rgba(0,0,0,0.04)]">
+<div class="flex justify-between items-center px-margin-mobile md:px-margin-desktop py-unit-2 max-w-container-max-width mx-auto">
+<a class="font-display-lg-mobile md:font-display-lg text-display-lg-mobile md:text-display-lg text-primary tracking-tighter" href="index.html">Revive Unisex Salon</a>
+<nav class="hidden md:flex items-center space-x-gutter">
+<a class="text-on-surface-variant font-label-bold text-label-bold hover:text-secondary transition-colors duration-300" href="index.html">Home</a>
+<a class="text-primary border-b-2 border-secondary font-label-bold text-label-bold opacity-80 transition-all duration-200" href="services.html">Services</a>
+<a class="text-on-surface-variant font-label-bold text-label-bold hover:text-secondary transition-colors duration-300" href="about.html">About Us</a>
+<a class="text-on-surface-variant font-label-bold text-label-bold hover:text-secondary transition-colors duration-300" href="gallery.html">Gallery</a>
+<a class="text-on-surface-variant font-label-bold text-label-bold hover:text-secondary transition-colors duration-300" href="contact.html">Contact Us</a>
+</nav>
+<a class="hidden md:block bg-dark text-on-primary px-8 py-4 rounded-lg font-button text-button hover:bg-opacity-90 transition-colors text-center" href="book.html">Book Appointment</a>
+<button id="mobile-menu-toggle" class="md:hidden text-primary">
+<span class="material-symbols-outlined" style="font-variation-settings: &quot;FILL&quot; 0;">menu</span>
+</button>
+</div>
+</header>
+
+<!-- Mobile Menu Drawer Overlay -->
+<div id="mobile-menu" class="fixed inset-0 z-50 bg-black/50 backdrop-blur-sm hidden flex justify-end">
+  <div class="w-72 bg-surface dark:bg-surface-container-highest h-full p-8 flex flex-col justify-between shadow-2xl relative">
+    <button id="close-menu" class="absolute top-6 right-6 text-primary">
+      <span class="material-symbols-outlined">close</span>
+    </button>
+    <div class="mt-8 flex flex-col gap-6">
+      <a class="font-display-lg text-2xl text-primary tracking-tighter block mb-4" href="index.html">Revive Unisex Salon</a>
+      <a class="font-label-bold text-lg text-on-surface-variant hover:text-secondary" href="index.html">Home</a>
+      <a class="font-label-bold text-lg text-primary border-l-4 border-secondary pl-3" href="services.html">Services</a>
+      <a class="font-label-bold text-lg text-on-surface-variant hover:text-secondary" href="about.html">About Us</a>
+      <a class="font-label-bold text-lg text-on-surface-variant hover:text-secondary" href="gallery.html">Gallery</a>
+      <a class="font-label-bold text-lg text-on-surface-variant hover:text-secondary" href="contact.html">Contact Us</a>
+    </div>
+    <div>
+      <a class="w-full text-center bg-primary text-on-primary font-button text-button py-4 rounded-lg block" href="book.html">Book Appointment</a>
+    </div>
+  </div>
+</div>
+
+<main>
+<!-- Hero Section -->
+<section class="px-margin-mobile md:px-margin-desktop py-section-gap max-w-container-max-width mx-auto text-center">
+<h1 class="font-display-lg-mobile md:font-display-lg text-display-lg-mobile md:text-display-lg text-primary mb-6">Services &amp; Pricing</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mx-auto">Explore our comprehensive menu of professional grooming and styling services. We believe in transparent pricing and exceptional quality for every client.</p>
+</section>
+<!-- Pricing & Services Section -->
+<section class="px-margin-mobile md:px-margin-desktop pb-section-gap max-w-container-max-width mx-auto">
+<!-- Controls: Search & Tabs -->
+<div class="flex flex-col md:flex-row justify-between items-center mb-12 gap-6">
+<!-- Tabs -->
+<div class="flex flex-wrap justify-center gap-4 w-full md:w-auto">
+<button class="tab-btn active px-6 py-3 rounded-full border border-outline-variant font-button text-button text-on-surface-variant hover:border-dark" onclick="openTab(event, 'mens-services')">Men's Services</button>
+<button class="tab-btn px-6 py-3 rounded-full border border-outline-variant font-button text-button text-on-surface-variant hover:border-dark" onclick="openTab(event, 'womens-services')">Women's Services</button>
+<button class="tab-btn px-6 py-3 rounded-full border border-gold text-gold font-button text-button hover:bg-gold hover:text-white" onclick="openTab(event, 'bridal-packages')">Bridal Packages</button>
+</div>
+<!-- Search -->
+<div class="relative w-full md:w-72">
+<input class="search-input w-full pl-10 pr-4 py-3 rounded-full border border-outline-variant bg-surface-container-lowest text-primary font-body-md transition-all" id="service-search" placeholder="Search services..." type="text">
+<span class="material-symbols-outlined absolute left-3 top-1/2 transform -translate-y-1/2 text-on-surface-variant">search</span>
+</div>
+</div>
+<!-- Men's Services Tab -->
+<div class="tab-content active" id="mens-services">
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter service-grid">
+<!-- Haircut -->
+<div class="glass-card rounded-xl p-6 luxury-shadow hover-elevate flex flex-col h-full service-item">
+<div class="flex justify-between items-start mb-4">
+<h3 class="font-headline-sm text-headline-sm text-primary service-name">Haircut</h3>
+<div class="flex flex-col items-end gap-1">
+<span class="font-label-bold text-label-bold text-primary bg-surface-container-high px-3 py-1 rounded-full">Kids ₹100</span>
+<span class="font-label-bold text-label-bold text-primary bg-surface-container-high px-3 py-1 rounded-full">Men ₹150</span>
+</div>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6 flex-grow">Precision cuts tailored to your face shape and personal style by our expert stylists.</p>
+<a class="w-full text-center bg-transparent text-primary border border-outline-variant rounded-lg py-3 font-button text-button hover:border-dark hover:bg-dark hover:text-white transition-all block" href="book.html?service=men_haircut">Book Now</a>
+</div>
+<!-- Beard -->
+<div class="glass-card rounded-xl p-6 luxury-shadow hover-elevate flex flex-col h-full service-item">
+<div class="flex justify-between items-start mb-4">
+<h3 class="font-headline-sm text-headline-sm text-primary service-name">Beard</h3>
+<div class="flex flex-col items-end gap-1">
+<span class="font-label-bold text-label-bold text-primary bg-surface-container-high px-3 py-1 rounded-full">Set ₹50</span>
+<span class="font-label-bold text-label-bold text-primary bg-surface-container-high px-3 py-1 rounded-full">Shaving ₹50</span>
+</div>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6 flex-grow">Expert trimming, shaping, and conditioning for a sharp, sophisticated beard.</p>
+<a class="w-full text-center bg-transparent text-primary border border-outline-variant rounded-lg py-3 font-button text-button hover:border-dark hover:bg-dark hover:text-white transition-all block" href="book.html?service=men_beard">Book Now</a>
+</div>
+<!-- Waxing -->
+<div class="glass-card rounded-xl p-6 luxury-shadow hover-elevate flex flex-col h-full service-item">
+<div class="flex justify-between items-start mb-4">
+<h3 class="font-headline-sm text-headline-sm text-primary service-name">Waxing</h3>
+<div class="flex flex-col items-end gap-1">
+<span class="font-label-bold text-label-bold text-primary bg-surface-container-high px-3 py-1 rounded-full">Face ₹100</span>
+<span class="font-label-bold text-label-bold text-primary bg-surface-container-high px-3 py-1 rounded-full">Nose ₹50</span>
+</div>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6 flex-grow">Precise threading and smooth, long-lasting waxing services for face and nose.</p>
+<a class="w-full text-center bg-transparent text-primary border border-outline-variant rounded-lg py-3 font-button text-button hover:border-dark hover:bg-dark hover:text-white transition-all block" href="book.html?service=men_waxing">Book Now</a>
+</div>
+<!-- Hair Colour -->
+<div class="glass-card rounded-xl p-6 luxury-shadow hover-elevate flex flex-col h-full service-item">
+<div class="flex justify-between items-start mb-4">
+<h3 class="font-headline-sm text-headline-sm text-primary service-name">Hair Colour</h3>
+<div class="flex flex-col items-end gap-1">
+<span class="font-label-bold text-label-bold text-primary bg-surface-container-high px-3 py-1 rounded-full">Gel ₹150</span>
+<span class="font-label-bold text-label-bold text-primary bg-surface-container-high px-3 py-1 rounded-full">Streax ₹200</span>
+<span class="font-label-bold text-label-bold text-primary bg-surface-container-high px-3 py-1 rounded-full">Inova ₹250</span>
+<span class="font-label-bold text-label-bold text-primary bg-surface-container-high px-3 py-1 rounded-full">L'Oréal ₹300</span>
+</div>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6 flex-grow">Global color, highlights, and grey coverage using premium products.</p>
+<a class="w-full text-center bg-transparent text-primary border border-outline-variant rounded-lg py-3 font-button text-button hover:border-dark hover:bg-dark hover:text-white transition-all block" href="book.html?service=men_hair_colour">Book Now</a>
+</div>
+<!-- D-Tan -->
+<div class="glass-card rounded-xl p-6 luxury-shadow hover-elevate flex flex-col h-full service-item">
+<div class="flex justify-between items-start mb-4">
+<h3 class="font-headline-sm text-headline-sm text-primary service-name">D-Tan</h3>
+<div class="flex flex-col items-end gap-1">
+<span class="font-label-bold text-label-bold text-primary bg-surface-container-high px-3 py-1 rounded-full">Basic ₹200</span>
+<span class="font-label-bold text-label-bold text-primary bg-surface-container-high px-3 py-1 rounded-full">Raaga ₹300</span>
+<span class="font-label-bold text-label-bold text-primary bg-surface-container-high px-3 py-1 rounded-full">FYC ₹400</span>
+</div>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6 flex-grow">Effective tan removal treatments to restore your natural complexion.</p>
+<a class="w-full text-center bg-transparent text-primary border border-outline-variant rounded-lg py-3 font-button text-button hover:border-dark hover:bg-dark hover:text-white transition-all block" href="book.html?service=men_dtan">Book Now</a>
+</div>
+<!-- Wax -->
+<div class="glass-card rounded-xl p-6 luxury-shadow hover-elevate flex flex-col h-full service-item">
+<div class="flex justify-between items-start mb-4">
+<h3 class="font-headline-sm text-headline-sm text-primary service-name">Wax</h3>
+<div class="flex flex-col items-end gap-1">
+<span class="font-label-bold text-label-bold text-primary bg-surface-container-high px-3 py-1 rounded-full text-xs">Hand: Aloe ₹200 | Gel ₹300 | Rica ₹400</span>
+<span class="font-label-bold text-label-bold text-primary bg-surface-container-high px-3 py-1 rounded-full text-xs">Leg: Aloe ₹350 | Gel ₹450 | Rica ₹550</span>
+</div>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6 flex-grow">Smooth and clean waxing services for hands and legs with premium waxes.</p>
+<a class="w-full text-center bg-transparent text-primary border border-outline-variant rounded-lg py-3 font-button text-button hover:border-dark hover:bg-dark hover:text-white transition-all block" href="book.html?service=men_wax">Book Now</a>
+</div>
+<!-- Facial -->
+<div class="glass-card rounded-xl p-6 luxury-shadow hover-elevate flex flex-col h-full service-item">
+<div class="flex justify-between items-start mb-4">
+<h3 class="font-headline-sm text-headline-sm text-primary service-name">Facial</h3>
+<div class="flex flex-col items-end gap-1">
+<span class="font-label-bold text-label-bold text-primary bg-surface-container-high px-3 py-1 rounded-full">Clean Up ₹300</span>
+<span class="font-label-bold text-label-bold text-primary bg-surface-container-high px-3 py-1 rounded-full">Oxy Glow ₹500</span>
+<span class="font-label-bold text-label-bold text-primary bg-surface-container-high px-3 py-1 rounded-full">FYC ₹700</span>
+<span class="font-label-bold text-label-bold text-primary bg-surface-container-high px-3 py-1 rounded-full">Aroma Magic ₹900</span>
+<span class="font-label-bold text-label-bold text-primary bg-surface-container-high px-3 py-1 rounded-full">Kenpki ₹1200</span>
+</div>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6 flex-grow">Deep cleansing and rejuvenating facials tailored for men's skin.</p>
+<a class="w-full text-center bg-transparent text-primary border border-outline-variant rounded-lg py-3 font-button text-button hover:border-dark hover:bg-dark hover:text-white transition-all block" href="book.html?service=men_facial">Book Now</a>
+</div>
+<!-- Groom Packages -->
+<div class="glass-card rounded-xl p-6 luxury-shadow hover-elevate flex flex-col h-full service-item border-gold/30 lg:col-span-2">
+<div class="flex flex-col md:flex-row justify-between items-start md:items-center mb-4 gap-4">
+<div>
+<span class="text-gold font-label-bold text-label-bold uppercase tracking-wider mb-1 block">Premium Package</span>
+<h3 class="font-headline-sm text-headline-sm text-primary service-name">Groom Packages</h3>
+</div>
+<div class="flex flex-col md:flex-row items-end gap-2">
+<span class="font-label-bold text-label-bold text-dark bg-gold/20 px-4 py-2 rounded-full border border-gold/50">Basic ₹2000</span>
+<span class="font-label-bold text-label-bold text-dark bg-gold/20 px-4 py-2 rounded-full border border-gold/50">Advance ₹4000</span>
+<span class="font-label-bold text-label-bold text-dark bg-gold/20 px-4 py-2 rounded-full border border-gold/50">Premium ₹6000</span>
+</div>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6 flex-grow">Comprehensive grooming packages designed to make you look flawless on your big day.</p>
+<a class="w-full md:w-auto md:px-12 text-center bg-dark text-white border border-dark rounded-lg py-3 font-button text-button hover:bg-opacity-90 transition-all block self-start" href="book.html?service=men_groom_packages">Consult Now</a>
+</div>
+</div>
+</div>
+<!-- Women's Services Tab -->
+<div class="tab-content" id="womens-services">
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter service-grid">
+<!-- Thread Work -->
+<div class="glass-card rounded-xl p-6 luxury-shadow hover-elevate flex flex-col h-full service-item">
+<div class="flex justify-between items-start mb-4">
+<h3 class="font-headline-sm text-headline-sm text-primary service-name">Thread Work</h3>
+<div class="flex flex-col items-end gap-1">
+<span class="font-label-bold text-label-bold text-primary bg-surface-container-high px-3 py-1 rounded-full">Eyebrows ₹30</span>
+<span class="font-label-bold text-label-bold text-primary bg-surface-container-high px-3 py-1 rounded-full">Forehead ₹10</span>
+<span class="font-label-bold text-label-bold text-primary bg-surface-container-high px-3 py-1 rounded-full">Upper Lips ₹10</span>
+</div>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6 flex-grow">Precise threading services for a clean and sculpted look.</p>
+<a class="w-full text-center bg-transparent text-primary border border-outline-variant rounded-lg py-3 font-button text-button hover:border-dark hover:bg-dark hover:text-white transition-all block" href="book.html?service=women_thread_work">Book Now</a>
+</div>
+<!-- Wax -->
+<div class="glass-card rounded-xl p-6 luxury-shadow hover-elevate flex flex-col h-full service-item">
+<div class="flex justify-between items-start mb-4">
+<h3 class="font-headline-sm text-headline-sm text-primary service-name">Wax</h3>
+<div class="flex flex-col items-end gap-1">
+<span class="font-label-bold text-label-bold text-primary bg-surface-container-high px-3 py-1 rounded-full text-xs">Hand: Aloe ₹100 | White Choco ₹150 | Gel ₹200 | Rica ₹300</span>
+<span class="font-label-bold text-label-bold text-primary bg-surface-container-high px-3 py-1 rounded-full text-xs">Leg Half: Aloe ₹100 | White Choco ₹150 | Gel ₹200</span>
+<span class="font-label-bold text-label-bold text-primary bg-surface-container-high px-3 py-1 rounded-full text-xs">Leg Full: Aloe ₹150 | White Choco ₹200 | Gel ₹250</span>
+</div>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6 flex-grow">Smooth and long-lasting body waxing services.</p>
+<a class="w-full text-center bg-transparent text-primary border border-outline-variant rounded-lg py-3 font-button text-button hover:border-dark hover:bg-dark hover:text-white transition-all block" href="book.html?service=women_wax">Book Now</a>
+</div>
+<!-- Bleach -->
+<div class="glass-card rounded-xl p-6 luxury-shadow hover-elevate flex flex-col h-full service-item">
+<div class="flex justify-between items-start mb-4">
+<h3 class="font-headline-sm text-headline-sm text-primary service-name">Bleach</h3>
+<div class="flex flex-col items-end gap-1">
+<span class="font-label-bold text-label-bold text-primary bg-surface-container-high px-3 py-1 rounded-full">Normal ₹80</span>
+<span class="font-label-bold text-label-bold text-primary bg-surface-container-high px-3 py-1 rounded-full">Oxy Glow ₹100</span>
+<span class="font-label-bold text-label-bold text-primary bg-surface-container-high px-3 py-1 rounded-full">Hydra Boost ₹120</span>
+<span class="font-label-bold text-label-bold text-primary bg-surface-container-high px-3 py-1 rounded-full">Oxylife ₹150</span>
+</div>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6 flex-grow">Skin brightening bleach treatments for an even skin tone.</p>
+<a class="w-full text-center bg-transparent text-primary border border-outline-variant rounded-lg py-3 font-button text-button hover:border-dark hover:bg-dark hover:text-white transition-all block" href="book.html?service=women_bleach">Book Now</a>
+</div>
+<!-- D-Tan -->
+<div class="glass-card rounded-xl p-6 luxury-shadow hover-elevate flex flex-col h-full service-item">
+<div class="flex justify-between items-start mb-4">
+<h3 class="font-headline-sm text-headline-sm text-primary service-name">D-Tan</h3>
+<div class="flex flex-col items-end gap-1">
+<span class="font-label-bold text-label-bold text-primary bg-surface-container-high px-3 py-1 rounded-full">Ozone ₹200</span>
+<span class="font-label-bold text-label-bold text-primary bg-surface-container-high px-3 py-1 rounded-full">Raaga ₹250</span>
+<span class="font-label-bold text-label-bold text-primary bg-surface-container-high px-3 py-1 rounded-full">FYC ₹300</span>
+<span class="font-label-bold text-label-bold text-primary bg-surface-container-high px-3 py-1 rounded-full">O3 ₹400</span>
+</div>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6 flex-grow">Effective tan removal treatments to restore your natural complexion.</p>
+<a class="w-full text-center bg-transparent text-primary border border-outline-variant rounded-lg py-3 font-button text-button hover:border-dark hover:bg-dark hover:text-white transition-all block" href="book.html?service=women_dtan">Book Now</a>
+</div>
+<!-- Facial -->
+<div class="glass-card rounded-xl p-6 luxury-shadow hover-elevate flex flex-col h-full service-item">
+<div class="flex justify-between items-start mb-4">
+<h3 class="font-headline-sm text-headline-sm text-primary service-name">Facial</h3>
+<div class="flex flex-col items-end gap-1">
+<span class="font-label-bold text-label-bold text-primary bg-surface-container-high px-3 py-1 rounded-full">Fruit ₹350</span>
+<span class="font-label-bold text-label-bold text-primary bg-surface-container-high px-3 py-1 rounded-full">Oxy Glow ₹450</span>
+<span class="font-label-bold text-label-bold text-primary bg-surface-container-high px-3 py-1 rounded-full">Red Wine ₹500</span>
+<span class="font-label-bold text-label-bold text-primary bg-surface-container-high px-3 py-1 rounded-full">Aroma Magic ₹600</span>
+<span class="font-label-bold text-label-bold text-primary bg-surface-container-high px-3 py-1 rounded-full">FYC Hydra Boost ₹1200</span>
+<span class="font-label-bold text-label-bold text-primary bg-surface-container-high px-3 py-1 rounded-full">O3 ₹1300</span>
+<span class="font-label-bold text-label-bold text-primary bg-surface-container-high px-3 py-1 rounded-full">Kenpki ₹1500</span>
+<span class="font-label-bold text-label-bold text-primary bg-surface-container-high px-3 py-1 rounded-full">Hydra Facial ₹2000</span>
+</div>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6 flex-grow">Rejuvenating facials customized for your skin type to achieve a radiant glow.</p>
+<a class="w-full text-center bg-transparent text-primary border border-outline-variant rounded-lg py-3 font-button text-button hover:border-dark hover:bg-dark hover:text-white transition-all block" href="book.html?service=women_facial">Book Now</a>
+</div>
+<!-- Mani-Pedi -->
+<div class="glass-card rounded-xl p-6 luxury-shadow hover-elevate flex flex-col h-full service-item">
+<div class="flex justify-between items-start mb-4">
+<h3 class="font-headline-sm text-headline-sm text-primary service-name">Mani-Pedi</h3>
+<div class="flex flex-col items-end gap-1">
+<span class="font-label-bold text-label-bold text-primary bg-surface-container-high px-3 py-1 rounded-full">Basic ₹900</span>
+<span class="font-label-bold text-label-bold text-primary bg-surface-container-high px-3 py-1 rounded-full">Advance ₹1200</span>
+<span class="font-label-bold text-label-bold text-primary bg-surface-container-high px-3 py-1 rounded-full">Premium ₹1600</span>
+</div>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6 flex-grow">Luxurious manicures and pedicures for perfectly groomed hands and feet.</p>
+<a class="w-full text-center bg-transparent text-primary border border-outline-variant rounded-lg py-3 font-button text-button hover:border-dark hover:bg-dark hover:text-white transition-all block" href="book.html?service=women_manipedi">Book Now</a>
+</div>
+<!-- Body Bleach -->
+<div class="glass-card rounded-xl p-6 luxury-shadow hover-elevate flex flex-col h-full service-item">
+<div class="flex justify-between items-start mb-4">
+<h3 class="font-headline-sm text-headline-sm text-primary service-name">Body Bleach</h3>
+<div class="flex flex-col items-end gap-1">
+<span class="font-label-bold text-label-bold text-primary bg-surface-container-high px-3 py-1 rounded-full">Basic ₹1000</span>
+<span class="font-label-bold text-label-bold text-primary bg-surface-container-high px-3 py-1 rounded-full">Premium ₹1400</span>
+</div>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6 flex-grow">Full body skin brightening and smoothing treatments.</p>
+<a class="w-full text-center bg-transparent text-primary border border-outline-variant rounded-lg py-3 font-button text-button hover:border-dark hover:bg-dark hover:text-white transition-all block" href="book.html?service=women_body_bleach">Book Now</a>
+</div>
+<!-- Hair Styles -->
+<div class="glass-card rounded-xl p-6 luxury-shadow hover-elevate flex flex-col h-full service-item">
+<div class="flex justify-between items-start mb-4">
+<h3 class="font-headline-sm text-headline-sm text-primary service-name">Hair Styles</h3>
+<div class="flex flex-col items-end gap-1">
+<span class="font-label-bold text-label-bold text-primary bg-surface-container-high px-3 py-1 rounded-full">Straight ₹200</span>
+<span class="font-label-bold text-label-bold text-primary bg-surface-container-high px-3 py-1 rounded-full">Curly ₹250</span>
+<span class="font-label-bold text-label-bold text-primary bg-surface-container-high px-3 py-1 rounded-full">Basic ₹300</span>
+<span class="font-label-bold text-label-bold text-primary bg-surface-container-high px-3 py-1 rounded-full">Advance ₹450</span>
+</div>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6 flex-grow">Elegant styling for any occasion, from simple straightening to complex updos.</p>
+<a class="w-full text-center bg-transparent text-primary border border-outline-variant rounded-lg py-3 font-button text-button hover:border-dark hover:bg-dark hover:text-white transition-all block" href="book.html?service=women_hair_styles">Book Now</a>
+</div>
+<!-- Body Polishing -->
+<div class="glass-card rounded-xl p-6 luxury-shadow hover-elevate flex flex-col h-full service-item">
+<div class="flex justify-between items-start mb-4">
+<h3 class="font-headline-sm text-headline-sm text-primary service-name">Body Polishing</h3>
+<span class="font-label-bold text-label-bold text-primary bg-surface-container-high px-3 py-1 rounded-full">With Oil ₹1500</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6 flex-grow">Exfoliating and nourishing body polishing treatments.</p>
+<a class="w-full text-center bg-transparent text-primary border border-outline-variant rounded-lg py-3 font-button text-button hover:border-dark hover:bg-dark hover:text-white transition-all block" href="book.html?service=women_body_polishing">Book Now</a>
+</div>
+<!-- Bikini Wax -->
+<div class="glass-card rounded-xl p-6 luxury-shadow hover-elevate flex flex-col h-full service-item">
+<div class="flex justify-between items-start mb-4">
+<h3 class="font-headline-sm text-headline-sm text-primary service-name">Bikini Wax</h3>
+<div class="flex flex-col items-end gap-1">
+<span class="font-label-bold text-label-bold text-primary bg-surface-container-high px-3 py-1 rounded-full">Rica ₹500</span>
+<span class="font-label-bold text-label-bold text-primary bg-surface-container-high px-3 py-1 rounded-full">Bean ₹800</span>
+</div>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6 flex-grow">Gentle and thorough waxing using premium wax.</p>
+<a class="w-full text-center bg-transparent text-primary border border-outline-variant rounded-lg py-3 font-button text-button hover:border-dark hover:bg-dark hover:text-white transition-all block" href="book.html?service=women_bikini_wax">Book Now</a>
+</div>
+<!-- Makeup -->
+<div class="glass-card rounded-xl p-6 luxury-shadow hover-elevate flex flex-col h-full service-item">
+<div class="flex justify-between items-start mb-4">
+<h3 class="font-headline-sm text-headline-sm text-primary service-name">Makeup</h3>
+<div class="flex flex-col items-end gap-1">
+<span class="font-label-bold text-label-bold text-primary bg-surface-container-high px-3 py-1 rounded-full">Basic ₹800</span>
+<span class="font-label-bold text-label-bold text-primary bg-surface-container-high px-3 py-1 rounded-full">Glam ₹1000</span>
+<span class="font-label-bold text-label-bold text-primary bg-surface-container-high px-3 py-1 rounded-full">HD ₹1500</span>
+<span class="font-label-bold text-label-bold text-primary bg-surface-container-high px-3 py-1 rounded-full">Engagement ₹3000</span>
+</div>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6 flex-grow">Professional makeup applications for flawless looks.</p>
+<a class="w-full text-center bg-transparent text-primary border border-outline-variant rounded-lg py-3 font-button text-button hover:border-dark hover:bg-dark hover:text-white transition-all block" href="book.html?service=women_makeup">Book Now</a>
+</div>
+<!-- Hair Spa -->
+<div class="glass-card rounded-xl p-6 luxury-shadow hover-elevate flex flex-col h-full service-item">
+<div class="flex justify-between items-start mb-4">
+<h3 class="font-headline-sm text-headline-sm text-primary service-name">Hair Spa</h3>
+<div class="flex flex-col items-end gap-1">
+<span class="font-label-bold text-label-bold text-primary bg-surface-container-high px-3 py-1 rounded-full">Basic ₹350</span>
+<span class="font-label-bold text-label-bold text-primary bg-surface-container-high px-3 py-1 rounded-full">L'Oréal ₹500</span>
+<span class="font-label-bold text-label-bold text-primary bg-surface-container-high px-3 py-1 rounded-full">Matrix ₹600</span>
+<span class="font-label-bold text-label-bold text-primary bg-surface-container-high px-3 py-1 rounded-full">Wella ₹800</span>
+<span class="font-label-bold text-label-bold text-primary bg-surface-container-high px-3 py-1 rounded-full">Anti Hair Fall ₹1000</span>
+</div>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6 flex-grow">Deep conditioning treatments to nourish scalp and restore shine and vitality.</p>
+<a class="w-full text-center bg-transparent text-primary border border-outline-variant rounded-lg py-3 font-button text-button hover:border-dark hover:bg-dark hover:text-white transition-all block" href="book.html?service=women_hair_spa">Book Now</a>
+</div>
+<!-- Chemical Treatments -->
+<div class="glass-card rounded-xl p-6 luxury-shadow hover-elevate flex flex-col h-full service-item">
+<div class="flex justify-between items-start mb-4">
+<h3 class="font-headline-sm text-headline-sm text-primary service-name">Chemical Treatments</h3>
+<div class="flex flex-col items-end gap-1">
+<span class="font-label-bold text-label-bold text-primary bg-surface-container-high px-3 py-1 rounded-full">Keratin ₹1500</span>
+<span class="font-label-bold text-label-bold text-primary bg-surface-container-high px-3 py-1 rounded-full">Botox ₹2000</span>
+<span class="font-label-bold text-label-bold text-primary bg-surface-container-high px-3 py-1 rounded-full">Neoplastic ₹2500</span>
+<span class="font-label-bold text-label-bold text-primary bg-surface-container-high px-3 py-1 rounded-full">Smoothing ₹3000</span>
+<span class="font-label-bold text-label-bold text-primary bg-surface-container-high px-3 py-1 rounded-full">Kera Smooth ₹4000</span>
+</div>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6 flex-grow">Specialized hair texture and smoothening treatments.</p>
+<a class="w-full text-center bg-transparent text-primary border border-outline-variant rounded-lg py-3 font-button text-button hover:border-dark hover:bg-dark hover:text-white transition-all block" href="book.html?service=women_chemical">Book Now</a>
+</div>
+<!-- Hair Colour -->
+<div class="glass-card rounded-xl p-6 luxury-shadow hover-elevate flex flex-col h-full service-item">
+<div class="flex justify-between items-start mb-4">
+<h3 class="font-headline-sm text-headline-sm text-primary service-name">Hair Colour</h3>
+<div class="flex flex-col items-end gap-1">
+<span class="font-label-bold text-label-bold text-primary bg-surface-container-high px-3 py-1 rounded-full">Root Touch Up ₹900</span>
+<span class="font-label-bold text-label-bold text-primary bg-surface-container-high px-3 py-1 rounded-full">Global ₹1600</span>
+<span class="font-label-bold text-label-bold text-primary bg-surface-container-high px-3 py-1 rounded-full">Highlights ₹150/strip</span>
+<span class="font-label-bold text-label-bold text-primary bg-surface-container-high px-3 py-1 rounded-full">Ombre ₹2000</span>
+<span class="font-label-bold text-label-bold text-primary bg-surface-container-high px-3 py-1 rounded-full">Balayage ₹2000</span>
+</div>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6 flex-grow">Vibrant highlights, balayage, ombre, and full-color transformations.</p>
+<a class="w-full text-center bg-transparent text-primary border border-outline-variant rounded-lg py-3 font-button text-button hover:border-dark hover:bg-dark hover:text-white transition-all block" href="book.html?service=women_hair_colour">Book Now</a>
+</div>
+<!-- Women's Hair Cut -->
+<div class="glass-card rounded-xl p-6 luxury-shadow hover-elevate flex flex-col h-full service-item">
+<div class="flex justify-between items-start mb-4">
+<h3 class="font-headline-sm text-headline-sm text-primary service-name">Women's Hair Cut</h3>
+<div class="flex flex-col items-end gap-1">
+<span class="font-label-bold text-label-bold text-primary bg-surface-container-high px-3 py-1 rounded-full">Straight ₹100</span>
+<span class="font-label-bold text-label-bold text-primary bg-surface-container-high px-3 py-1 rounded-full">U&amp;V ₹150</span>
+<span class="font-label-bold text-label-bold text-primary bg-surface-container-high px-3 py-1 rounded-full">Bob ₹250</span>
+<span class="font-label-bold text-label-bold text-primary bg-surface-container-high px-3 py-1 rounded-full">Advance ₹350</span>
+</div>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6 flex-grow">Precision cuts and trims to match your style.</p>
+<a class="w-full text-center bg-transparent text-primary border border-outline-variant rounded-lg py-3 font-button text-button hover:border-dark hover:bg-dark hover:text-white transition-all block" href="book.html?service=women_haircut">Book Now</a>
+</div>
+</div>
+</div>
+<!-- Bridal Packages Tab -->
+<div class="tab-content" id="bridal-packages">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8 service-grid items-center">
+<!-- Basic Bridal -->
+<div class="glass-card rounded-xl p-8 luxury-shadow hover-elevate flex flex-col h-full border border-gold/30 relative overflow-hidden service-item">
+<div class="text-center mb-6">
+<h3 class="font-headline-sm text-headline-sm text-primary service-name mb-2">Basic Bridal</h3>
+<div class="font-display-lg-mobile text-gold mb-1">₹10,000</div>
+<p class="font-body-md text-body-md text-on-surface-variant">Essential elegance for your special day.</p>
+</div>
+<ul class="space-y-4 mb-8 flex-grow font-body-md text-body-md text-primary">
+<li class="flex items-center gap-3"><span class="material-symbols-outlined text-gold text-sm">check_circle</span> Traditional Bridal Makeup</li>
+<li class="flex items-center gap-3"><span class="material-symbols-outlined text-gold text-sm">check_circle</span> Classic Hairdo</li>
+<li class="flex items-center gap-3"><span class="material-symbols-outlined text-gold text-sm">check_circle</span> Saree Draping</li>
+<li class="flex items-center gap-3"><span class="material-symbols-outlined text-gold text-sm">check_circle</span> Basic Nail Paint</li>
+</ul>
+<a class="w-full text-center bg-transparent text-primary border border-gold rounded-lg py-3 font-button text-button hover:bg-gold hover:text-white transition-all block" href="book.html?service=bridal_basic">Book Basic</a>
+</div>
+<!-- Premium Bridal (Center/Highlighted) -->
+<div class="bg-dark rounded-xl p-8 luxury-shadow hover-elevate flex flex-col h-full md:scale-105 relative overflow-hidden service-item z-10 border border-gold">
+<div class="absolute top-0 right-0 bg-gold text-white font-label-bold text-[10px] uppercase tracking-wider px-4 py-1 rounded-bl-lg">Most Popular</div>
+<div class="text-center mb-6">
+<h3 class="font-headline-sm text-headline-sm text-white service-name mb-2">Premium Bridal</h3>
+<div class="font-display-lg-mobile text-gold mb-1">₹20,000</div>
+<p class="font-body-md text-body-md text-gray-300">The ultimate luxury experience for the bride.</p>
+</div>
+<ul class="space-y-4 mb-8 flex-grow font-body-md text-body-md text-white">
+<li class="flex items-center gap-3"><span class="material-symbols-outlined text-gold text-sm">check_circle</span> HD/Airbrush Bridal Makeup</li>
+<li class="flex items-center gap-3"><span class="material-symbols-outlined text-gold text-sm">check_circle</span> Premium Custom Hairdo</li>
+<li class="flex items-center gap-3"><span class="material-symbols-outlined text-gold text-sm">check_circle</span> Luxury Draping</li>
+<li class="flex items-center gap-3"><span class="material-symbols-outlined text-gold text-sm">check_circle</span> Gel Nails / Extensions</li>
+<li class="flex items-center gap-3"><span class="material-symbols-outlined text-gold text-sm">check_circle</span> Pre-bridal Trial Session</li>
+<li class="flex items-center gap-3"><span class="material-symbols-outlined text-gold text-sm">check_circle</span> Luxury Skincare Prep</li>
+</ul>
+<a class="w-full text-center bg-gold text-white border border-gold rounded-lg py-3 font-button text-button hover:bg-opacity-90 transition-all block shadow-[0_0_15px_rgba(212,175,55,0.4)]" href="book.html?service=bridal_premium">Book Premium</a>
+</div>
+<!-- Advance Bridal -->
+<div class="glass-card rounded-xl p-8 luxury-shadow hover-elevate flex flex-col h-full border border-gold/30 relative overflow-hidden service-item">
+<div class="text-center mb-6">
+<h3 class="font-headline-sm text-headline-sm text-primary service-name mb-2">Advance Bridal</h3>
+<div class="font-display-lg-mobile text-gold mb-1">₹15,000</div>
+<p class="font-body-md text-body-md text-on-surface-variant">Enhanced beauty and flawless finish.</p>
+</div>
+<ul class="space-y-4 mb-8 flex-grow font-body-md text-body-md text-primary">
+<li class="flex items-center gap-3"><span class="material-symbols-outlined text-gold text-sm">check_circle</span> HD Bridal Makeup</li>
+<li class="flex items-center gap-3"><span class="material-symbols-outlined text-gold text-sm">check_circle</span> Advance Hair Styling</li>
+<li class="flex items-center gap-3"><span class="material-symbols-outlined text-gold text-sm">check_circle</span> Advance Draping</li>
+<li class="flex items-center gap-3"><span class="material-symbols-outlined text-gold text-sm">check_circle</span> Premium Nail Art</li>
+<li class="flex items-center gap-3"><span class="material-symbols-outlined text-gold text-sm">check_circle</span> Pre-bridal Consultation</li>
+</ul>
+<a class="w-full text-center bg-transparent text-primary border border-gold rounded-lg py-3 font-button text-button hover:bg-gold hover:text-white transition-all block" href="book.html?service=bridal_advance">Book Advance</a>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container-low w-full pt-section-gap pb-unit-8 border-t border-outline-variant">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-gutter px-margin-mobile md:px-margin-desktop max-w-container-max-width mx-auto">
+<div class="md:col-span-1 mb-8 md:mb-0">
+<span class="font-headline-md text-headline-md text-primary mb-4 block">Revive Unisex Salon</span>
+<p class="font-body-md text-body-md text-on-surface-variant">Elevating your natural beauty in a sanctuary of luxury.</p>
+</div>
+<div class="md:col-span-3 flex flex-wrap gap-8 justify-start md:justify-end">
+<a class="font-label-bold text-label-bold text-on-surface-variant hover:text-secondary transition-colors duration-200" href="index.html">Home</a>
+<a class="font-label-bold text-label-bold text-primary underline hover:text-secondary transition-colors duration-200" href="services.html">Services</a>
+<a class="font-label-bold text-label-bold text-on-surface-variant hover:text-secondary transition-colors duration-200" href="gallery.html">Gallery</a>
+<a class="font-label-bold text-label-bold text-on-surface-variant hover:text-secondary transition-colors duration-200" href="book.html">Book Appointment</a>
+<a class="font-label-bold text-label-bold text-on-surface-variant hover:text-secondary transition-colors duration-200" href="about.html">About Us</a>
+<a class="font-label-bold text-label-bold text-on-surface-variant hover:text-secondary transition-colors duration-200" href="contact.html">Contact Us</a>
+</div>
+<div class="col-span-1 md:col-span-4 mt-12 pt-8 border-t border-outline-variant/30 flex justify-between items-center">
+<p class="font-body-md text-body-md text-on-surface-variant">© 2024 Revive Unisex Salon. All rights reserved.</p>
+</div>
+</div>
+</footer>
+
+<!-- Tab and Search Logic + Mobile Menu -->
+<script>
+    function openTab(evt, tabName) {
+        var i, tabcontent, tablinks;
+        
+        // Hide all tab content
+        tabcontent = document.getElementsByClassName("tab-content");
+        for (i = 0; i < tabcontent.length; i++) {
+            tabcontent[i].classList.remove("active");
+        }
+        
+        // Remove active class from all buttons
+        tablinks = document.getElementsByClassName("tab-btn");
+        for (i = 0; i < tablinks.length; i++) {
+            tablinks[i].className = tablinks[i].className.replace(" active", "");
+            tablinks[i].classList.remove("bg-dark", "text-white");
+            // reset gold tab specifically if it was active
+            if(tablinks[i].innerText.includes("Bridal")) {
+                 tablinks[i].classList.remove("bg-gold", "text-white");
+                 tablinks[i].classList.add("text-gold");
+            } else {
+                 tablinks[i].classList.add("text-on-surface-variant");
+            }
+        }
+        
+        // Show current tab, add active class to button
+        document.getElementById(tabName).classList.add("active");
+        evt.currentTarget.className += " active";
+        
+        // Specific styling for active state based on tab type
+        if(tabName === 'bridal-packages') {
+            evt.currentTarget.classList.add("bg-gold", "text-white");
+            evt.currentTarget.classList.remove("text-gold");
+        } else {
+            evt.currentTarget.classList.add("bg-dark", "text-white");
+            evt.currentTarget.classList.remove("text-on-surface-variant");
+        }
+
+        // Trigger search filter to apply to new active tab
+        triggerSearch();
+    }
+
+    // Search Functionality
+    document.getElementById('service-search').addEventListener('keyup', triggerSearch);
+
+    function triggerSearch() {
+        let filter = document.getElementById('service-search').value.toLowerCase();
+        let activeTab = document.querySelector('.tab-content.active');
+        let serviceItems = activeTab.querySelectorAll('.service-item');
+
+        serviceItems.forEach(item => {
+            let serviceName = item.querySelector('.service-name').innerText.toLowerCase();
+            if (serviceName.indexOf(filter) > -1) {
+                item.style.display = "";
+            } else {
+                item.style.display = "none";
+            }
+        });
+    }
+
+    // Mobile Menu Drawer Logic
+    document.addEventListener('DOMContentLoaded', () => {
+        const toggleBtn = document.getElementById('mobile-menu-toggle');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const closeBtn = document.getElementById('close-menu');
+
+        if (toggleBtn && mobileMenu) {
+            toggleBtn.addEventListener('click', () => {
+                mobileMenu.classList.remove('hidden');
+            });
+        }
+
+        if (closeBtn && mobileMenu) {
+            closeBtn.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        }
+
+        if (mobileMenu) {
+            mobileMenu.addEventListener('click', (e) => {
+                if (e.target === mobileMenu) {
+                    mobileMenu.classList.add('hidden');
+                }
+            });
+        }
+    });
+</script>
+
+<div id="preact-border-shadow-host" popover="manual" style="border-width: medium; border-style: none; border-color: currentcolor; border-image: initial; padding: 0px; margin: 0px; inset: 0px; position: fixed; width: 100vw; height: 100vh; background: transparent; pointer-events: none;"></div></body></html>

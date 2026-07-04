@@ -1,0 +1,609 @@
+<!DOCTYPE html>
+<html class="light" lang="en"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Book Appointment - Revive Unisex Salon</title>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&amp;family=Plus+Jakarta+Sans:wght@400;600&amp;display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-error": "#ffffff",
+                        "tertiary-fixed": "#e5e2df",
+                        "on-secondary-fixed-variant": "#574500",
+                        "on-tertiary": "#ffffff",
+                        "surface-bright": "#fbf9f8",
+                        "secondary-container": "#fed65b",
+                        "on-secondary-fixed": "#241a00",
+                        "on-primary-container": "#858383",
+                        "surface-container-lowest": "#ffffff",
+                        "tertiary": "#000000",
+                        "on-tertiary-fixed": "#1c1c1a",
+                        "tertiary-container": "#1c1c1a",
+                        "outline-variant": "#c4c7c7",
+                        "on-background": "#1b1c1c",
+                        "background": "#fbf9f8",
+                        "surface-container-high": "#eae8e7",
+                        "primary-fixed-dim": "#c8c6c5",
+                        "surface-container-highest": "#e4e2e1",
+                        "surface-dim": "#dcd9d9",
+                        "secondary": "#735c00",
+                        "on-primary-fixed": "#1c1b1b",
+                        "inverse-on-surface": "#f3f0f0",
+                        "outline": "#747878",
+                        "on-primary": "#ffffff",
+                        "surface-container-low": "#f6f3f2",
+                        "surface-container": "#f0eded",
+                        "inverse-surface": "#303030",
+                        "on-tertiary-fixed-variant": "#474745",
+                        "surface": "#fbf9f8",
+                        "on-tertiary-container": "#858481",
+                        "on-surface-variant": "#444748",
+                        "primary-fixed": "#e5e2e1",
+                        "primary": "#000000",
+                        "error-container": "#ffdad6",
+                        "on-primary-fixed-variant": "#474646",
+                        "secondary-fixed-dim": "#e9c349",
+                        "primary-container": "#1c1b1b",
+                        "error": "#ba1a1a",
+                        "on-secondary": "#ffffff",
+                        "on-error-container": "#93000a",
+                        "surface-variant": "#e4e2e1",
+                        "tertiary-fixed-dim": "#c8c6c3",
+                        "inverse-primary": "#c8c6c5",
+                        "surface-tint": "#5f5e5e",
+                        "on-surface": "#1b1c1c",
+                        "on-secondary-container": "#745c00",
+                        "secondary-fixed": "#ffe088",
+                        "gold": "#D4AF37"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "gutter": "24px",
+                        "margin-mobile": "20px",
+                        "margin-desktop": "64px",
+                        "container-max-width": "1280px",
+                        "unit": "8px",
+                        "section-gap": "120px"
+                    },
+                    "fontFamily": {
+                        "display-lg": ["Playfair Display"],
+                        "display-lg-mobile": ["Playfair Display"],
+                        "headline-md": ["Playfair Display"],
+                        "body-lg": ["Plus Jakarta Sans"],
+                        "headline-sm": ["Playfair Display"],
+                        "body-md": ["Plus Jakarta Sans"],
+                        "label-bold": ["Plus Jakarta Sans"],
+                        "button": ["Plus Jakarta Sans"]
+                    },
+                    "fontSize": {
+                        "display-lg": ["48px", { "lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "display-lg-mobile": ["36px", { "lineHeight": "1.2", "letterSpacing": "-0.01em", "fontWeight": "700" }],
+                        "headline-md": ["32px", { "lineHeight": "1.3", "fontWeight": "600" }],
+                        "body-lg": ["18px", { "lineHeight": "1.6", "fontWeight": "400" }],
+                        "headline-sm": ["24px", { "lineHeight": "1.4", "fontWeight": "600" }],
+                        "body-md": ["16px", { "lineHeight": "1.6", "fontWeight": "400" }],
+                        "label-bold": ["14px", { "lineHeight": "1.2", "letterSpacing": "0.05em", "fontWeight": "600" }],
+                        "button": ["16px", { "lineHeight": "1.0", "letterSpacing": "0.02em", "fontWeight": "600" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .glass-panel {
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+        }
+        .luxury-input {
+            border: none;
+            border-bottom: 1px solid #c4c7c7; /* outline-variant */
+            background-color: transparent;
+            border-radius: 0;
+            padding: 0.5rem 0;
+            transition: border-color 0.3s ease, box-shadow 0.3s ease;
+        }
+        .luxury-input:focus {
+            outline: none;
+            box-shadow: none;
+            border-bottom: 2px solid #735c00; /* secondary / gold */
+        }
+        
+        .service-dropdown-container {
+            background: rgba(255, 255, 255, 0.6);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border-radius: 8px 8px 0 0;
+            padding: 8px 12px;
+            border-bottom: 1px solid #c4c7c7;
+            transition: all 0.3s ease;
+        }
+        .service-dropdown-container:focus-within {
+            border-bottom: 2px solid #D4AF37;
+            background: rgba(255, 255, 255, 0.8);
+        }
+        .service-select {
+            border: none !important;
+            padding: 0.5rem 0 !important;
+            background: transparent !important;
+            box-shadow: none !important;
+        }
+        .service-select:focus {
+            box-shadow: none !important;
+            border: none !important;
+        }
+        
+        optgroup[label="Bridal Packages"] {
+            color: #D4AF37;
+            font-weight: 700;
+        }
+        
+        .luxury-btn {
+            background-color: #121212;
+            color: #ffffff;
+            padding: 16px 32px;
+            border-radius: 8px;
+            transition: background-color 0.3s ease;
+        }
+        .luxury-btn:hover {
+            background-color: #303030;
+        }
+        
+        /* Step transitions */
+        .step-content {
+            display: none;
+            opacity: 0;
+            transition: opacity 0.4s ease-in-out;
+        }
+        .step-content.active {
+            display: block;
+            opacity: 1;
+        }
+    </style>
+<style>*, ::before, ::after{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }/* ! tailwindcss v3.4.17 | MIT License | https://tailwindcss.com */*,::after,::before{box-sizing:border-box;border-width:0;border-style:solid;border-color:#e5e7eb}::after,::before{--tw-content:''}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;tab-size:4;font-family:ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0;padding:0}legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}[type='text'],input:where(:not([type])),[type='email'],[type='url'],[type='password'],[type='number'],[type='date'],[type='datetime-local'],[type='month'],[type='search'],[type='tel'],[type='time'],[type='week'],[multiple],textarea,select{-webkit-appearance:none;appearance:none;background-color:#fff;border-color:#6b7280;border-width:1px;border-radius:0px;padding-top:0.5rem;padding-right:0.75rem;padding-bottom:0.5rem;padding-left:0.75rem;font-size:1rem;line-height:1.5rem;--tw-shadow:0 0 #0000;}[type='text']:focus, input:where(:not([type])):focus, [type='email']:focus, [type='url']:focus, [type='password']:focus, [type='number']:focus, [type='date']:focus, [type='datetime-local']:focus, [type='month']:focus, [type='search']:focus, [type='tel']:focus, [type='time']:focus, [type='week']:focus, [multiple]:focus, textarea:focus, select:focus{outline:2px solid transparent;outline-offset:2px;--tw-ring-inset:var(--tw-empty,/*!*/ /*!*/);--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:#2563eb;--tw-ring-offset-shadow:var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);--tw-ring-shadow:var(--tw-ring-inset) 0 0 0 calc(1px + var(--tw-ring-offset-width)) var(--tw-ring-color);box-shadow:var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow);border-color:#2563eb}input::placeholder,textarea::placeholder{color:#6b7280;opacity:1}::-webkit-datetime-edit-fields-wrapper{padding:0}::-webkit-date-and-time-value{min-height:1.5em;text-align:inherit}::-webkit-datetime-edit{display:inline-flex}::-webkit-datetime-edit,::-webkit-datetime-edit-year-field,::-webkit-datetime-edit-month-field,::-webkit-datetime-edit-day-field,::-webkit-datetime-edit-hour-field,::-webkit-datetime-edit-minute-field,::-webkit-datetime-edit-second-field,::-webkit-datetime-edit-millisecond-field,::-webkit-datetime-edit-meridiem-field{padding-top:0;padding-bottom:0}select{background-image:url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 20 20'%3e%3cpath stroke='%236b7280' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='M6 8l4 4 4-4'/%3e%3c/svg%3e");background-position:right 0.5rem center;background-repeat:no-repeat;background-size:1.5em 1.5em;padding-right:2.5rem;print-color-adjust:exact}[multiple],[size]:where(select:not([size="1"])){background-image:initial;background-position:initial;background-repeat:unset;background-size:initial;padding-right:0.75rem;print-color-adjust:unset}[type='checkbox'],[type='radio']{-webkit-appearance:none;appearance:none;padding:0;print-color-adjust:exact;display:inline-block;vertical-align:middle;background-origin:border-box;-webkit-user-select:none;user-select:none;flex-shrink:0;height:1rem;width:1rem;color:#2563eb;background-color:#fff;border-color:#6b7280;border-width:1px;--tw-shadow:0 0 #0000}[type='checkbox']{border-radius:0px}[type='radio']{border-radius:100%}[type='checkbox']:focus,[type='radio']:focus{outline:2px solid transparent;outline-offset:2px;--tw-ring-inset:var(--tw-empty,/*!*/ /*!*/);--tw-ring-offset-width:2px;--tw-ring-offset-color:#fff;--tw-ring-color:#2563eb;--tw-ring-offset-shadow:var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);--tw-ring-shadow:var(--tw-ring-inset) 0 0 0 calc(2px + var(--tw-ring-offset-width)) var(--tw-ring-color);box-shadow:var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow)}[type='checkbox']:checked,[type='radio']:checked{border-color:transparent;background-color:currentColor;background-size:100% 100%;background-position:center;background-repeat:no-repeat}[type='checkbox']:checked{background-image:url("data:image/svg+xml,%3csvg viewBox='0 0 16 16' fill='white' xmlns='http://www.w3.org/2000/svg'%3e%3cpath d='M12.207 4.793a1 1 0 010 1.414l-5 5a1 1 0 01-1.414 0l-2-2a1 1 0 011.414-1.414L6.5 9.086l4.293-4.293a1 1 0 011.414 0z'/%3e%3c/svg%3e");}@media (forced-colors: active) {[type='checkbox']:checked{-webkit-appearance:auto;appearance:auto}}[type='radio']:checked{background-image:url("data:image/svg+xml,%3csvg viewBox='0 0 16 16' fill='white' xmlns='http://www.w3.org/2000/svg'%3e%3ccircle cx='8' cy='8' r='3'/%3e%3c/svg%3e");}@media (forced-colors: active) {[type='radio']:checked{-webkit-appearance:auto;appearance:auto}}[type='checkbox']:checked:hover,[type='checkbox']:checked:focus,[type='radio']:checked:hover,[type='radio']:checked:focus{border-color:transparent;background-color:currentColor}[type='checkbox']:indeterminate{background-image:url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 16 16'%3e%3cpath stroke='white' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='M4 8h8'/%3e%3c/svg%3e");border-color:transparent;background-color:currentColor;background-size:100% 100%;background-position:center;background-repeat:no-repeat;}@media (forced-colors: active) {[type='checkbox']:indeterminate{-webkit-appearance:auto;appearance:auto}}[type='checkbox']:indeterminate:hover,[type='checkbox']:indeterminate:focus{border-color:transparent;background-color:currentColor}[type='file']{background:unset;border-color:inherit;border-width:0;border-radius:0;padding:0;font-size:unset;line-height:inherit}[type='file']:focus{outline:1px solid ButtonText;outline:1px auto -webkit-focus-ring-color}.pointer-events-none{pointer-events:none}.fixed{position:fixed}.absolute{position:absolute}.relative{position:relative}.inset-0{inset:0px}.-left-32{left:-8rem}.-top-32{top:-8rem}.bottom-6{bottom:1.5rem}.left-6{left:1.5rem}.right-0{right:0px}.right-3{right:0.75rem}.right-6{right:1.5rem}.top-0{top:0px}.top-1\/2{top:50%}.top-6{top:1.5rem}.z-10{z-index:10}.z-50{z-index:50}.col-span-1{grid-column:span 1 / span 1}.mx-auto{margin-left:auto;margin-right:auto}.mb-12{margin-bottom:3rem}.mb-2{margin-bottom:0.5rem}.mb-4{margin-bottom:1rem}.mb-6{margin-bottom:1.5rem}.mb-8{margin-bottom:2rem}.mt-1{margin-top:0.25rem}.mt-12{margin-top:3rem}.mt-8{margin-top:2rem}.block{display:block}.flex{display:flex}.grid{display:grid}.hidden{display:none}.h-1{height:0.25rem}.h-20{height:5rem}.h-64{height:16rem}.h-full{height:100%}.min-h-screen{min-height:100vh}.w-1\/3{width:33.333333%}.w-20{width:5rem}.w-64{width:16rem}.w-72{width:18rem}.w-full{width:100%}.max-w-container-max-width{max-width:1280px}.max-w-md{max-width:28rem}.flex-1{flex:1 1 0%}.shrink-0{flex-shrink:0}.flex-grow{flex-grow:1}.-translate-y-1\/2{--tw-translate-y:-50%;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.resize-none{resize:none}.appearance-none{-webkit-appearance:none;appearance:none}.grid-cols-1{grid-template-columns:repeat(1, minmax(0, 1fr))}.flex-col{flex-direction:column}.flex-wrap{flex-wrap:wrap}.items-start{align-items:flex-start}.items-center{align-items:center}.justify-end{justify-content:flex-end}.justify-center{justify-content:center}.justify-between{justify-content:space-between}.gap-2{gap:0.5rem}.gap-4{gap:1rem}.gap-6{gap:1.5rem}.gap-8{gap:2rem}.gap-gutter{gap:24px}.gap-x-8{column-gap:2rem}.gap-y-4{row-gap:1rem}.space-x-4 > :not([hidden]) ~ :not([hidden]){--tw-space-x-reverse:0;margin-right:calc(1rem * var(--tw-space-x-reverse));margin-left:calc(1rem * calc(1 - var(--tw-space-x-reverse)))}.space-x-gutter > :not([hidden]) ~ :not([hidden]){--tw-space-x-reverse:0;margin-right:calc(24px * var(--tw-space-x-reverse));margin-left:calc(24px * calc(1 - var(--tw-space-x-reverse)))}.space-y-6 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1.5rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1.5rem * var(--tw-space-y-reverse))}.space-y-8 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(2rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(2rem * var(--tw-space-y-reverse))}.overflow-hidden{overflow:hidden}.rounded-full{border-radius:9999px}.rounded-lg{border-radius:0.5rem}.rounded-xl{border-radius:0.75rem}.border{border-width:1px}.border-b{border-bottom-width:1px}.border-t{border-top-width:1px}.border-outline-variant{--tw-border-opacity:1;border-color:rgb(196 199 199 / var(--tw-border-opacity, 1))}.border-secondary{--tw-border-opacity:1;border-color:rgb(115 92 0 / var(--tw-border-opacity, 1))}.border-surface-container-low{--tw-border-opacity:1;border-color:rgb(246 243 242 / var(--tw-border-opacity, 1))}.bg-background{--tw-bg-opacity:1;background-color:rgb(251 249 248 / var(--tw-bg-opacity, 1))}.bg-black\/50{background-color:rgb(0 0 0 / 0.5)}.bg-primary{--tw-bg-opacity:1;background-color:rgb(0 0 0 / var(--tw-bg-opacity, 1))}.bg-secondary{--tw-bg-opacity:1;background-color:rgb(115 92 0 / var(--tw-bg-opacity, 1))}.bg-secondary-fixed{--tw-bg-opacity:1;background-color:rgb(255 224 136 / var(--tw-bg-opacity, 1))}.bg-secondary-fixed-dim\/20{background-color:rgb(233 195 73 / 0.2)}.bg-surface{--tw-bg-opacity:1;background-color:rgb(251 249 248 / var(--tw-bg-opacity, 1))}.bg-surface-container-high{--tw-bg-opacity:1;background-color:rgb(234 232 231 / var(--tw-bg-opacity, 1))}.bg-surface-container-low{--tw-bg-opacity:1;background-color:rgb(246 243 242 / var(--tw-bg-opacity, 1))}.bg-surface-container-lowest{--tw-bg-opacity:1;background-color:rgb(255 255 255 / var(--tw-bg-opacity, 1))}.bg-surface\/80{background-color:rgb(251 249 248 / 0.8)}.bg-transparent{background-color:transparent}.bg-gradient-to-t{background-image:linear-gradient(to top, var(--tw-gradient-stops))}.from-primary\/60{--tw-gradient-from:rgb(0 0 0 / 0.6) var(--tw-gradient-from-position);--tw-gradient-to:rgb(0 0 0 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.to-transparent{--tw-gradient-to:transparent var(--tw-gradient-to-position)}.bg-cover{background-size:cover}.bg-center{background-position:center}.p-2{padding:0.5rem}.p-8{padding:2rem}.px-margin-mobile{padding-left:20px;padding-right:20px}.py-12{padding-top:3rem;padding-bottom:3rem}.py-4{padding-top:1rem;padding-bottom:1rem}.py-section-gap{padding-top:120px;padding-bottom:120px}.pb-1{padding-bottom:0.25rem}.pr-8{padding-right:2rem}.pt-24{padding-top:6rem}.pt-section-gap{padding-top:120px}.text-center{text-align:center}.font-body-lg{font-family:Plus Jakarta Sans}.font-body-md{font-family:Plus Jakarta Sans}.font-button{font-family:Plus Jakarta Sans}.font-display-lg{font-family:Playfair Display}.font-display-lg-mobile{font-family:Playfair Display}.font-headline-md{font-family:Playfair Display}.font-headline-sm{font-family:Playfair Display}.font-label-bold{font-family:Plus Jakarta Sans}.text-2xl{font-size:1.5rem;line-height:2rem}.text-4xl{font-size:2.25rem;line-height:2.5rem}.text-body-lg{font-size:18px;line-height:1.6;font-weight:400}.text-body-md{font-size:16px;line-height:1.6;font-weight:400}.text-button{font-size:16px;line-height:1.0;letter-spacing:0.02em;font-weight:600}.text-display-lg-mobile{font-size:36px;line-height:1.2;letter-spacing:-0.01em;font-weight:700}.text-headline-md{font-size:32px;line-height:1.3;font-weight:600}.text-headline-sm{font-size:24px;line-height:1.4;font-weight:600}.text-label-bold{font-size:14px;line-height:1.2;letter-spacing:0.05em;font-weight:600}.text-lg{font-size:1.125rem;line-height:1.75rem}.text-sm{font-size:0.875rem;line-height:1.25rem}.tracking-tighter{letter-spacing:-0.05em}.text-gold{--tw-text-opacity:1;color:rgb(212 175 55 / var(--tw-text-opacity, 1))}.text-on-background{--tw-text-opacity:1;color:rgb(27 28 28 / var(--tw-text-opacity, 1))}.text-on-primary{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.text-on-secondary{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.text-on-surface{--tw-text-opacity:1;color:rgb(27 28 28 / var(--tw-text-opacity, 1))}.text-on-surface-variant{--tw-text-opacity:1;color:rgb(68 71 72 / var(--tw-text-opacity, 1))}.text-primary{--tw-text-opacity:1;color:rgb(0 0 0 / var(--tw-text-opacity, 1))}.text-secondary{--tw-text-opacity:1;color:rgb(115 92 0 / var(--tw-text-opacity, 1))}.antialiased{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}.shadow-2xl{--tw-shadow:0 25px 50px -12px rgb(0 0 0 / 0.25);--tw-shadow-colored:0 25px 50px -12px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-\[0px_10px_40px_rgba\(0\2c 0\2c 0\2c 0\.04\)\]{--tw-shadow:0px 10px 40px rgba(0,0,0,0.04);--tw-shadow-colored:0px 10px 40px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-lg{--tw-shadow:0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 10px 15px -3px var(--tw-shadow-color), 0 4px 6px -4px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-sm{--tw-shadow:0 1px 2px 0 rgb(0 0 0 / 0.05);--tw-shadow-colored:0 1px 2px 0 var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-secondary\/20{--tw-shadow-color:rgb(115 92 0 / 0.2);--tw-shadow:var(--tw-shadow-colored)}.blur-\[100px\]{--tw-blur:blur(100px);filter:var(--tw-blur) var(--tw-brightness) var(--tw-contrast) var(--tw-grayscale) var(--tw-hue-rotate) var(--tw-invert) var(--tw-saturate) var(--tw-sepia) var(--tw-drop-shadow)}.backdrop-blur-md{--tw-backdrop-blur:blur(12px);-webkit-backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia)}.backdrop-blur-sm{--tw-backdrop-blur:blur(4px);-webkit-backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia)}.transition-all{transition-property:all;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.transition-colors{transition-property:color, background-color, border-color, fill, stroke, -webkit-text-decoration-color;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, -webkit-text-decoration-color;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.duration-200{transition-duration:200ms}.duration-300{transition-duration:300ms}.hover\:border-primary:hover{--tw-border-opacity:1;border-color:rgb(0 0 0 / var(--tw-border-opacity, 1))}.hover\:bg-secondary-fixed-dim:hover{--tw-bg-opacity:1;background-color:rgb(233 195 73 / var(--tw-bg-opacity, 1))}.hover\:text-primary:hover{--tw-text-opacity:1;color:rgb(0 0 0 / var(--tw-text-opacity, 1))}.hover\:text-secondary:hover{--tw-text-opacity:1;color:rgb(115 92 0 / var(--tw-text-opacity, 1))}.dark\:bg-surface-container-highest:is(.dark *){--tw-bg-opacity:1;background-color:rgb(228 226 225 / var(--tw-bg-opacity, 1))}@media (min-width: 768px){.md\:col-span-3{grid-column:span 3 / span 3}.md\:col-span-4{grid-column:span 4 / span 4}.md\:block{display:block}.md\:flex{display:flex}.md\:hidden{display:none}.md\:grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.md\:grid-cols-4{grid-template-columns:repeat(4, minmax(0, 1fr))}.md\:px-margin-desktop{padding-left:64px;padding-right:64px}.md\:font-display-lg{font-family:Playfair Display}.md\:text-display-lg{font-size:48px;line-height:1.2;letter-spacing:-0.02em;font-weight:700}}@media (min-width: 1024px){.lg\:h-1\/2{height:50%}.lg\:w-1\/3{width:33.333333%}.lg\:w-2\/3{width:66.666667%}.lg\:flex-row{flex-direction:row}.lg\:p-12{padding:3rem}}</style><style id="antigravity-scroll-lock-style">
+  html:root body.antigravity-scroll-lock {
+    overflow: hidden !important;
+  }
+</style><style>
+  body::-webkit-scrollbar {
+    display: none;
+  }
+  html::-webkit-scrollbar {
+    display: none;
+  }
+</style></head>
+<body class="bg-background text-on-background font-body-md antialiased min-h-screen flex flex-col pt-24">
+<!-- TopNavBar -->
+<header class="fixed top-0 w-full z-50 bg-surface/80 backdrop-blur-md shadow-sm shadow-[0px_10px_40px_rgba(0,0,0,0.04)]">
+<div class="flex justify-between items-center px-margin-mobile md:px-margin-desktop py-unit-2 max-w-container-max-width mx-auto">
+<a class="font-display-lg-mobile md:font-display-lg text-display-lg-mobile md:text-display-lg text-primary tracking-tighter" href="index.html">Revive Unisex Salon</a>
+<nav class="hidden md:flex items-center space-x-gutter font-label-bold text-label-bold">
+<a class="text-on-surface-variant hover:text-secondary transition-colors duration-300" href="index.html">Home</a>
+<a class="text-on-surface-variant hover:text-secondary transition-colors duration-300" href="services.html">Services</a>
+<a class="text-on-surface-variant hover:text-secondary transition-colors duration-300" href="about.html">About Us</a>
+<a class="text-on-surface-variant hover:text-secondary transition-colors duration-300" href="gallery.html">Gallery</a>
+<a class="text-on-surface-variant hover:text-secondary transition-colors duration-300" href="contact.html">Contact Us</a>
+</nav>
+<a class="luxury-btn hidden md:block font-button text-button text-center" href="book.html">Book Appointment</a>
+<!-- Mobile Menu Icon -->
+<button id="mobile-menu-toggle" class="md:hidden text-primary">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">menu</span>
+</button>
+</div>
+</header>
+
+<!-- Mobile Menu Drawer Overlay -->
+<div id="mobile-menu" class="fixed inset-0 z-50 bg-black/50 backdrop-blur-sm hidden flex justify-end">
+  <div class="w-72 bg-surface dark:bg-surface-container-highest h-full p-8 flex flex-col justify-between shadow-2xl relative">
+    <button id="close-menu" class="absolute top-6 right-6 text-primary">
+      <span class="material-symbols-outlined">close</span>
+    </button>
+    <div class="mt-8 flex flex-col gap-6">
+      <a class="font-display-lg text-2xl text-primary tracking-tighter block mb-4" href="index.html">Revive Unisex Salon</a>
+      <a class="font-label-bold text-lg text-on-surface-variant hover:text-secondary" href="index.html">Home</a>
+      <a class="font-label-bold text-lg text-on-surface-variant hover:text-secondary" href="services.html">Services</a>
+      <a class="font-label-bold text-lg text-on-surface-variant hover:text-secondary" href="about.html">About Us</a>
+      <a class="font-label-bold text-lg text-on-surface-variant hover:text-secondary" href="gallery.html">Gallery</a>
+      <a class="font-label-bold text-lg text-on-surface-variant hover:text-secondary" href="contact.html">Contact Us</a>
+    </div>
+    <div>
+      <a class="w-full text-center bg-primary text-on-primary font-button text-button py-4 rounded-lg block" href="book.html">Book Appointment</a>
+    </div>
+  </div>
+</div>
+
+<!-- Main Content Canvas -->
+<main class="flex-grow w-full max-w-container-max-width mx-auto px-margin-mobile md:px-margin-desktop py-section-gap flex flex-col lg:flex-row gap-gutter relative">
+<!-- Left: Form Area -->
+<section class="w-full lg:w-2/3 bg-surface-container-lowest rounded-xl shadow-[0px_10px_40px_rgba(0,0,0,0.04)] p-8 lg:p-12 border border-surface-container-low relative overflow-hidden">
+<!-- Decorative background blur -->
+<div class="absolute -top-32 -left-32 w-64 h-64 bg-secondary-fixed-dim/20 rounded-full blur-[100px] pointer-events-none"></div>
+<div id="booking-flow">
+<div class="mb-12">
+<h1 class="font-headline-md text-headline-md text-primary mb-2">Request an Appointment</h1>
+<p class="font-body-md text-body-md text-on-surface-variant">Reserve your sanctuary of relaxation. Please provide your details below.</p>
+</div>
+<!-- Progress Indicator -->
+<div class="flex items-center space-x-4 mb-8">
+<div class="flex-1 h-1 bg-surface-container-high rounded-full overflow-hidden">
+<div class="h-full bg-secondary transition-all duration-300 w-1/3" id="progress-bar"></div>
+</div>
+<span class="font-label-bold text-label-bold text-secondary" id="step-indicator">Step 1 of 3</span>
+</div>
+<form class="space-y-8 relative z-10" id="appointment-form">
+<!-- Step 1: Personal Details -->
+<div class="step-content active" id="step-1">
+<h2 class="font-headline-sm text-headline-sm text-primary mb-6">Personal Details</h2>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8 mb-8">
+<div class="flex flex-col">
+<label class="font-label-bold text-label-bold text-on-surface-variant mb-2" for="fullName">Full Name *</label>
+<input class="luxury-input w-full font-body-lg text-body-lg text-primary" id="fullName" name="fullName" placeholder="Jane Doe" required="" type="text">
+</div>
+<div class="flex flex-col">
+<label class="font-label-bold text-label-bold text-on-surface-variant mb-2" for="email">Email Address *</label>
+<input class="luxury-input w-full font-body-lg text-body-lg text-primary" id="email" name="email" placeholder="jane@example.com" required="" type="email">
+</div>
+<div class="flex flex-col">
+<label class="font-label-bold text-label-bold text-on-surface-variant mb-2" for="phone">Phone Number *</label>
+<input class="luxury-input w-full font-body-lg text-body-lg text-primary" id="phone" name="phone" placeholder="+91 XXXXX XXXXX" required="" type="tel">
+</div>
+<div class="flex flex-col">
+<label class="font-label-bold text-label-bold text-on-surface-variant mb-2" for="whatsapp">WhatsApp Number (Optional)</label>
+<input class="luxury-input w-full font-body-lg text-body-lg text-primary" id="whatsapp" name="whatsapp" placeholder="+91 XXXXX XXXXX" type="tel">
+</div>
+</div>
+<div class="mt-8 flex justify-end">
+<button class="luxury-btn font-button text-button flex items-center gap-2" onclick="nextStep(2)" type="button">
+                                Next <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</button>
+</div>
+</div>
+<!-- Step 2: Address & Service -->
+<div class="step-content" id="step-2">
+<h2 class="font-headline-sm text-headline-sm text-primary mb-6">Service &amp; Location</h2>
+<div class="flex flex-col mb-8">
+<label class="font-label-bold text-label-bold text-on-surface-variant mb-2" for="service">Select Service *</label>
+<div class="relative service-dropdown-container">
+<select class="service-select w-full font-body-lg text-body-lg text-primary appearance-none pr-8 bg-transparent" id="service" name="service" required="">
+<option disabled="" selected="" value="">Choose a premium service</option>
+<optgroup label="Men's Services">
+<option value="men_haircut">Haircut</option>
+<option value="men_beard">Beard</option>
+<option value="men_waxing">Waxing</option>
+<option value="men_hair_colour">Hair Colour</option>
+<option value="men_dtan">D-Tan</option>
+<option value="men_wax">Wax</option>
+<option value="men_facial">Facial</option>
+<option value="men_groom_packages">Groom Packages</option>
+</optgroup>
+<optgroup label="Women's Services">
+<option value="women_thread_work">Thread Work</option>
+<option value="women_wax">Wax</option>
+<option value="women_bleach">Bleach</option>
+<option value="women_dtan">D-Tan</option>
+<option value="women_facial">Facial</option>
+<option value="women_manipedi">Mani-Pedi</option>
+<option value="women_body_bleach">Body Bleach</option>
+<option value="women_hair_styles">Hair Styles</option>
+<option value="women_body_polishing">Body Polishing</option>
+<option value="women_bikini_wax">Bikini Wax</option>
+<option value="women_makeup">Makeup</option>
+<option value="women_hair_spa">Hair Spa</option>
+<option value="women_chemical">Chemical Treatments</option>
+<option value="women_hair_colour">Hair Colour</option>
+<option value="women_haircut">Women's Hair Cut</option>
+</optgroup>
+<optgroup label="Bridal Packages">
+<option value="bridal_basic">Basic Bridal</option>
+<option value="bridal_premium">Premium Bridal</option>
+<option value="bridal_advance">Advance Bridal</option>
+</optgroup>
+</select>
+<span class="material-symbols-outlined absolute right-3 top-1/2 -translate-y-1/2 pointer-events-none text-gold">expand_more</span>
+</div>
+</div>
+<div class="space-y-8 mb-8">
+<div class="flex flex-col">
+<label class="font-label-bold text-label-bold text-on-surface-variant mb-2" for="address">Complete Address *</label>
+<input class="luxury-input w-full font-body-lg text-body-lg text-primary" id="address" name="address" placeholder="123 Luxury Lane, Hisar, Haryana" required="" type="text">
+</div>
+</div>
+<div class="mt-8 flex justify-between">
+<button class="text-on-surface-variant font-button text-button flex items-center gap-2 hover:text-primary transition-colors" onclick="prevStep(1)" type="button">
+<span class="material-symbols-outlined text-sm">arrow_back</span> Back
+                            </button>
+<button class="luxury-btn font-button text-button flex items-center gap-2" onclick="nextStep(3)" type="button">
+                                Next <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</button>
+</div>
+</div>
+<!-- Step 3: Date, Time & Notes -->
+<div class="step-content" id="step-3">
+<h2 class="font-headline-sm text-headline-sm text-primary mb-6">Date &amp; Time</h2>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8 mb-8">
+<div class="flex flex-col">
+<label class="font-label-bold text-label-bold text-on-surface-variant mb-2" for="date">Preferred Date *</label>
+<input class="luxury-input w-full font-body-lg text-body-lg text-primary text-on-surface" id="date" name="date" required="" type="date">
+</div>
+<div class="flex flex-col">
+<label class="font-label-bold text-label-bold text-on-surface-variant mb-2" for="time">Preferred Time Slot *</label>
+<div class="relative">
+<select class="luxury-input w-full font-body-lg text-body-lg text-primary appearance-none pr-8 bg-transparent" id="time" name="time" required="">
+<option disabled="" selected="" value="">Select an hour (09 AM - 08 PM)</option>
+<option value="09:00 AM">09:00 AM</option>
+<option value="10:00 AM">10:00 AM</option>
+<option value="11:00 AM">11:00 AM</option>
+<option value="12:00 PM">12:00 PM</option>
+<option value="01:00 PM">01:00 PM</option>
+<option value="02:00 PM">02:00 PM</option>
+<option value="03:00 PM">03:00 PM</option>
+<option value="04:00 PM">04:00 PM</option>
+<option value="05:00 PM">05:00 PM</option>
+<option value="06:00 PM">06:00 PM</option>
+<option value="07:00 PM">07:00 PM</option>
+</select>
+<span class="material-symbols-outlined absolute right-0 top-1/2 -translate-y-1/2 pointer-events-none text-on-surface-variant">expand_more</span>
+</div>
+</div>
+</div>
+<div class="flex flex-col mb-8">
+<label class="font-label-bold text-label-bold text-on-surface-variant mb-2" for="notes">Additional Notes / Special Requests</label>
+<textarea class="luxury-input w-full font-body-lg text-body-lg text-primary resize-none" id="notes" name="notes" placeholder="Any specific requirements or allergies we should know about?" rows="3"></textarea>
+</div>
+<div class="mt-8 flex justify-between">
+<button class="text-on-surface-variant font-button text-button flex items-center gap-2 hover:text-primary transition-colors" onclick="prevStep(2)" type="button">
+<span class="material-symbols-outlined text-sm">arrow_back</span> Back
+                            </button>
+<button class="luxury-btn font-button text-button bg-secondary text-on-secondary hover:bg-secondary-fixed-dim shadow-lg shadow-secondary/20 flex items-center gap-2" type="submit">
+                                Confirm &amp; WhatsApp <span class="material-symbols-outlined text-sm">check</span>
+</button>
+</div>
+</div>
+</form>
+</div>
+<!-- Success Message (Hidden initially) -->
+<div class="hidden h-full flex-col items-center justify-center text-center py-12" id="success-message">
+<div class="w-20 h-20 bg-secondary-fixed rounded-full flex items-center justify-center mb-6">
+<span class="material-symbols-outlined text-secondary text-4xl" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+</div>
+<h2 class="font-headline-md text-headline-md text-primary mb-4">Inquiry Initiated!</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-md mx-auto mb-8">Your details have been pre-filled. We've opened a WhatsApp window to securely complete and send your booking message to +91 8529629979.</p>
+<button class="text-secondary font-button text-button border-b border-secondary pb-1 hover:text-primary hover:border-primary transition-colors" onclick="resetForm()">Book Another Appointment</button>
+</div>
+</section>
+<!-- Right: Contextual Panel -->
+<aside class="w-full lg:w-1/3 flex flex-col gap-8">
+<!-- Image Card -->
+<div class="w-full h-64 lg:h-1/2 rounded-xl overflow-hidden relative shadow-[0px_10px_40px_rgba(0,0,0,0.04)]">
+<div class="bg-cover bg-center w-full h-full absolute inset-0" data-alt="A high-end modern salon interior." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBB7R-fIsm1W3SZOI429-dJTaAi12chqOrnUrY5SNxpgZME7HQFzds0So7IwftgK586eX1ox3H0v745HvHSrwpLtgRaydJgXrBilfYUVVh3KwvTthAoHuS39SODCEnK8nDYI7P4LhJ57qMpWjc6nUcaBjcyz_nFdwaMFQSpAVKmalr75YNc8bZIDgJ-mLUoDQRtdwNm8jTkVUQFh49zYxBqqjsmsa1XC0jLr96THLIMLt9xtsnDgdhqNK03haXJscDWrHtftW7d7Ck')"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/60 to-transparent"></div>
+<div class="absolute bottom-6 left-6 right-6">
+<p class="font-headline-sm text-headline-sm text-on-primary">A Sanctuary of Style</p>
+</div>
+</div>
+<!-- "Why Book" Bento Card -->
+<div class="bg-surface-container-low rounded-xl p-8 shadow-[0px_10px_40px_rgba(0,0,0,0.04)] flex-grow flex flex-col justify-center">
+<h3 class="font-headline-sm text-headline-sm text-primary mb-6">Why Book With Us?</h3>
+<ul class="space-y-6">
+<li class="flex items-start gap-4">
+<div class="p-2 bg-secondary-fixed rounded-full shrink-0">
+<span class="material-symbols-outlined text-secondary text-sm">stars</span>
+</div>
+<div>
+<h4 class="font-label-bold text-label-bold text-primary">Master Stylists</h4>
+<p class="font-body-md text-body-md text-on-surface-variant mt-1 text-sm">Our artisans are internationally trained, bringing cutting-edge techniques to every session.</p>
+</div>
+</li>
+<li class="flex items-start gap-4">
+<div class="p-2 bg-secondary-fixed rounded-full shrink-0">
+<span class="material-symbols-outlined text-secondary text-sm">spa</span>
+</div>
+<div>
+<h4 class="font-label-bold text-label-bold text-primary">Premium Products</h4>
+<p class="font-body-md text-body-md text-on-surface-variant mt-1 text-sm">We exclusively use high-end, sustainable products designed to elevate your hair and skin health.</p>
+</div>
+</li>
+<li class="flex items-start gap-4">
+<div class="p-2 bg-secondary-fixed rounded-full shrink-0">
+<span class="material-symbols-outlined text-secondary text-sm">event_seat</span>
+</div>
+<div>
+<h4 class="font-label-bold text-label-bold text-primary">Exclusive Ambience</h4>
+<p class="font-body-md text-body-md text-on-surface-variant mt-1 text-sm">Relax in an unhurried, meticulously curated environment designed for your comfort.</p>
+</div>
+</li>
+</ul>
+</div>
+</aside>
+</main>
+<!-- Footer -->
+<footer class="w-full pt-section-gap pb-unit-8 bg-surface-container-low border-t border-outline-variant grid grid-cols-1 md:grid-cols-4 gap-gutter px-margin-mobile md:px-margin-desktop max-w-container-max-width mx-auto">
+<div class="col-span-1 md:col-span-4 mb-8">
+<div class="font-headline-md text-headline-md text-primary">Revive Unisex Salon</div>
+</div>
+<div class="col-span-1 md:col-span-3 flex flex-wrap gap-x-8 gap-y-4 font-label-bold text-label-bold">
+<a class="text-on-surface-variant hover:text-secondary transition-colors duration-200" href="index.html">Home</a>
+<a class="text-on-surface-variant hover:text-secondary transition-colors duration-200" href="services.html">Services</a>
+<a class="text-on-surface-variant hover:text-secondary transition-colors duration-200" href="gallery.html">Gallery</a>
+<a class="text-on-surface-variant hover:text-secondary transition-colors duration-200" href="book.html">Book Appointment</a>
+<a class="text-on-surface-variant hover:text-secondary transition-colors duration-200" href="about.html">About Us</a>
+<a class="text-on-surface-variant hover:text-secondary transition-colors duration-200" href="contact.html">Contact Us</a>
+</div>
+<div class="col-span-1 md:col-span-4 mt-12 font-body-md text-body-md text-on-surface-variant text-sm">
+            © 2024 Revive Unisex Salon. All rights reserved.
+        </div>
+</footer>
+
+<script>
+        // Simple form navigation logic
+        let currentStep = 1;
+        const totalSteps = 3;
+
+        function updateUI() {
+            // Update steps visibility
+            document.querySelectorAll('.step-content').forEach((el, index) => {
+                if (index + 1 === currentStep) {
+                    el.classList.add('active');
+                } else {
+                    el.classList.remove('active');
+                }
+            });
+
+            // Update Progress bar
+            const progress = (currentStep / totalSteps) * 100;
+            document.getElementById('progress-bar').style.width = `${progress}%`;
+            document.getElementById('step-indicator').innerText = `Step ${currentStep} of ${totalSteps}`;
+        }
+
+        function validateCurrentStep() {
+            const currentStepEl = document.getElementById(`step-${currentStep}`);
+            const inputs = currentStepEl.querySelectorAll('input[required], select[required]');
+            let isValid = true;
+            
+            inputs.forEach(input => {
+                if (!input.value.trim()) {
+                    isValid = false;
+                    if (input.classList.contains('service-select')) {
+                        input.parentElement.style.borderBottomColor = '#ba1a1a';
+                    } else {
+                        input.style.borderBottomColor = '#ba1a1a'; // error color
+                    }
+                } else {
+                    if (input.classList.contains('service-select')) {
+                        input.parentElement.style.borderBottomColor = '';
+                    } else {
+                        input.style.borderBottomColor = ''; // reset
+                    }
+                }
+            });
+            
+            return isValid;
+        }
+
+        function nextStep(step) {
+            if (validateCurrentStep()) {
+                currentStep = step;
+                updateUI();
+            }
+        }
+
+        function prevStep(step) {
+            currentStep = step;
+            updateUI();
+        }
+
+        document.getElementById('appointment-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            if (validateCurrentStep()) {
+                // Get form details
+                const fullName = document.getElementById('fullName').value;
+                const email = document.getElementById('email').value;
+                const phone = document.getElementById('phone').value;
+                const whatsappNum = document.getElementById('whatsapp').value || 'N/A';
+                
+                const serviceSelect = document.getElementById('service');
+                const serviceText = serviceSelect.options[serviceSelect.selectedIndex].text;
+                const address = document.getElementById('address').value;
+                
+                const date = document.getElementById('date').value;
+                const time = document.getElementById('time').value;
+                const notes = document.getElementById('notes').value || 'None';
+
+                // Format WhatsApp message
+                const textMessage = `Hello Revive Unisex Salon, I'd like to request a premium appointment:
+- Name: ${fullName}
+- Email: ${email}
+- Phone: ${phone}
+- WhatsApp Number: ${whatsappNum}
+- Service: ${serviceText}
+- Address: ${address}
+- Date: ${date}
+- Time: ${time}
+- Notes: ${notes}`;
+
+                const encodedText = encodeURIComponent(textMessage);
+                const whatsappUrl = `https://wa.me/918529629979?text=${encodedText}`;
+
+                // Redirect to WhatsApp
+                window.open(whatsappUrl, '_blank');
+
+                // Update UI state to success
+                document.getElementById('booking-flow').classList.add('hidden');
+                const successMsg = document.getElementById('success-message');
+                successMsg.classList.remove('hidden');
+                successMsg.classList.add('flex');
+            }
+        });
+
+        function resetForm() {
+            document.getElementById('appointment-form').reset();
+            currentStep = 1;
+            updateUI();
+            document.getElementById('booking-flow').classList.remove('hidden');
+            const successMsg = document.getElementById('success-message');
+            successMsg.classList.add('hidden');
+            successMsg.classList.remove('flex');
+        }
+        
+        // Reset validation styles on input
+        document.querySelectorAll('input, select').forEach(el => {
+            el.addEventListener('input', function() {
+                if(this.value.trim()) {
+                    if (this.classList.contains('service-select')) {
+                        this.parentElement.style.borderBottomColor = '';
+                    } else {
+                        this.style.borderBottomColor = '';
+                    }
+                }
+            });
+        });
+
+        // Parse query parameter to preselect service
+        document.addEventListener('DOMContentLoaded', () => {
+            const urlParams = new URLSearchParams(window.location.search);
+            const serviceParam = urlParams.get('service');
+            if (serviceParam) {
+                const serviceSelect = document.getElementById('service');
+                if (serviceSelect) {
+                    serviceSelect.value = serviceParam;
+                }
+            }
+
+            // Mobile Menu Drawer Logic
+            const toggleBtn = document.getElementById('mobile-menu-toggle');
+            const mobileMenu = document.getElementById('mobile-menu');
+            const closeBtn = document.getElementById('close-menu');
+
+            if (toggleBtn && mobileMenu) {
+                toggleBtn.addEventListener('click', () => {
+                    mobileMenu.classList.remove('hidden');
+                });
+            }
+
+            if (closeBtn && mobileMenu) {
+                closeBtn.addEventListener('click', () => {
+                    mobileMenu.classList.add('hidden');
+                });
+            }
+
+            if (mobileMenu) {
+                mobileMenu.addEventListener('click', (e) => {
+                    if (e.target === mobileMenu) {
+                        mobileMenu.classList.add('hidden');
+                    }
+                });
+            }
+        });
+    </script>
+
+<div id="preact-border-shadow-host" popover="manual" style="border-width: medium; border-style: none; border-color: currentcolor; border-image: initial; padding: 0px; margin: 0px; inset: 0px; position: fixed; width: 100vw; height: 100vh; background: transparent; pointer-events: none;"></div></body></html>
